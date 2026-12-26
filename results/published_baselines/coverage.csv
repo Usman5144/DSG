@@ -1,0 +1,10 @@
+method,split,common_total,scored,coverage_common,planned_total,complete
+align,controlled,420,420,1.0,420,True
+align,dev,2206,2206,1.0,2300,True
+align,eval,3887,3887,1.0,4000,True
+mini,controlled,420,420,1.0,420,True
+mini,dev,2206,2206,1.0,2300,True
+mini,eval,3887,3887,1.0,4000,True
+bart,controlled,420,420,1.0,420,True
+bart,dev,2206,2206,1.0,2300,True
+bart,eval,3887,3887,1.0,4000,True

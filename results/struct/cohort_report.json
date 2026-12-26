@@ -1,0 +1,276 @@
+{
+  "counts": {
+    "dev_overlap": 50,
+    "eval_disjoint": 50,
+    "eval_overlap": 150,
+    "external_overlap": 8
+  },
+  "flow": [
+    {
+      "label": "REFUTES",
+      "n": 37,
+      "source_split": "dev",
+      "status": "gold_word_cap",
+      "topology": "disjoint"
+    },
+    {
+      "label": "REFUTES",
+      "n": 6,
+      "source_split": "dev",
+      "status": "missing_gold_text",
+      "topology": "disjoint"
+    },
+    {
+      "label": "REFUTES",
+      "n": 15,
+      "source_split": "dev",
+      "status": "no_length_matched_pair",
+      "topology": "disjoint"
+    },
+    {
+      "label": "REFUTES",
+      "n": 17,
+      "source_split": "dev",
+      "status": "text_valid",
+      "topology": "disjoint"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 31,
+      "source_split": "dev",
+      "status": "gold_word_cap",
+      "topology": "disjoint"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 4,
+      "source_split": "dev",
+      "status": "missing_gold_text",
+      "topology": "disjoint"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 15,
+      "source_split": "dev",
+      "status": "no_length_matched_pair",
+      "topology": "disjoint"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 39,
+      "source_split": "dev",
+      "status": "text_valid",
+      "topology": "disjoint"
+    },
+    {
+      "label": "REFUTES",
+      "n": 7,
+      "source_split": "dev",
+      "status": "gold_word_cap",
+      "topology": "overlap"
+    },
+    {
+      "label": "REFUTES",
+      "n": 2,
+      "source_split": "dev",
+      "status": "no_length_matched_pair",
+      "topology": "overlap"
+    },
+    {
+      "label": "REFUTES",
+      "n": 6,
+      "source_split": "dev",
+      "status": "text_valid",
+      "topology": "overlap"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 9,
+      "source_split": "dev",
+      "status": "gold_word_cap",
+      "topology": "overlap"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 1,
+      "source_split": "dev",
+      "status": "missing_gold_text",
+      "topology": "overlap"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 1,
+      "source_split": "dev",
+      "status": "no_length_matched_pair",
+      "topology": "overlap"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 5,
+      "source_split": "dev",
+      "status": "text_valid",
+      "topology": "overlap"
+    },
+    {
+      "label": "REFUTES",
+      "n": 349,
+      "source_split": "train",
+      "status": "gold_word_cap",
+      "topology": "disjoint"
+    },
+    {
+      "label": "REFUTES",
+      "n": 19,
+      "source_split": "train",
+      "status": "missing_gold_text",
+      "topology": "disjoint"
+    },
+    {
+      "label": "REFUTES",
+      "n": 77,
+      "source_split": "train",
+      "status": "no_length_matched_pair",
+      "topology": "disjoint"
+    },
+    {
+      "label": "REFUTES",
+      "n": 477,
+      "source_split": "train",
+      "status": "text_valid",
+      "topology": "disjoint"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 921,
+      "source_split": "train",
+      "status": "gold_word_cap",
+      "topology": "disjoint"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 53,
+      "source_split": "train",
+      "status": "missing_gold_text",
+      "topology": "disjoint"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 248,
+      "source_split": "train",
+      "status": "no_length_matched_pair",
+      "topology": "disjoint"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 1505,
+      "source_split": "train",
+      "status": "text_valid",
+      "topology": "disjoint"
+    },
+    {
+      "label": "REFUTES",
+      "n": 49,
+      "source_split": "train",
+      "status": "gold_word_cap",
+      "topology": "overlap"
+    },
+    {
+      "label": "REFUTES",
+      "n": 5,
+      "source_split": "train",
+      "status": "missing_gold_text",
+      "topology": "overlap"
+    },
+    {
+      "label": "REFUTES",
+      "n": 1,
+      "source_split": "train",
+      "status": "no_length_matched_pair",
+      "topology": "overlap"
+    },
+    {
+      "label": "REFUTES",
+      "n": 62,
+      "source_split": "train",
+      "status": "text_valid",
+      "topology": "overlap"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 162,
+      "source_split": "train",
+      "status": "gold_word_cap",
+      "topology": "overlap"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 7,
+      "source_split": "train",
+      "status": "missing_gold_text",
+      "topology": "overlap"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 7,
+      "source_split": "train",
+      "status": "no_length_matched_pair",
+      "topology": "overlap"
+    },
+    {
+      "label": "SUPPORTS",
+      "n": 312,
+      "source_split": "train",
+      "status": "text_valid",
+      "topology": "overlap"
+    }
+  ],
+  "label_counts": [
+    {
+      "label": "entailment",
+      "n": 50,
+      "split": "dev_overlap"
+    },
+    {
+      "label": "contradiction",
+      "n": 25,
+      "split": "eval_disjoint"
+    },
+    {
+      "label": "entailment",
+      "n": 25,
+      "split": "eval_disjoint"
+    },
+    {
+      "label": "contradiction",
+      "n": 58,
+      "split": "eval_overlap"
+    },
+    {
+      "label": "entailment",
+      "n": 92,
+      "split": "eval_overlap"
+    },
+    {
+      "label": "contradiction",
+      "n": 4,
+      "split": "external_overlap"
+    },
+    {
+      "label": "entailment",
+      "n": 4,
+      "split": "external_overlap"
+    }
+  ],
+  "preflight_sha256": "658a678e8f51623a5f8611da459da1238cd25fceb598cb1202e026e51383aa1d",
+  "scope": "text-recovered proposed cohort; no inference, no outcomes; freeze pending review",
+  "seed": "DSG-STRUCT-20261220-v1",
+  "target_achieved": true,
+  "tasks_sha256": "2095e66f160402d271c5d44e06218a411f238b7e9f5b6ec7958879497459477e",
+  "wiki": {
+    "duplicate_identical_pages": 0,
+    "found": 5958,
+    "members": 109,
+    "requested": 6023
+  },
+  "wiki_sha256": "4b06d95da6adf7fe02d2796176c670dacccb21348da89cba4c50676ab99665f2"
+}

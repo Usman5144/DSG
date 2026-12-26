@@ -1,0 +1,50 @@
+{
+  "H2": {
+    "delta_auroc": -0.00021623041071838767,
+    "ci95": [
+      -0.0006973953101974739,
+      0.00024346900560359277
+    ],
+    "ci97_5": [
+      -0.0007524440542991645,
+      0.0003363941700913522
+    ],
+    "valid_resamples": 2000,
+    "task_clusters": 400,
+    "bootstrap_seed": 20261214
+  },
+  "H1": {
+    "reader": "reader1",
+    "dataset": "all",
+    "planned_pairs": 210,
+    "scorable_pairs": 210,
+    "unscorable_pairs": 0,
+    "both_correct": 134,
+    "complete_only": 53,
+    "incomplete_only": 7,
+    "neither_correct": 16,
+    "complete_accuracy": 0.8904761904761904,
+    "incomplete_accuracy": 0.6714285714285714,
+    "paired_accuracy_delta": 0.21904761904761905,
+    "ci95": [
+      0.1523809523809524,
+      0.2857142857142857
+    ],
+    "ci97_5": [
+      0.14285714285714285,
+      0.29523809523809524
+    ],
+    "mcnemar_exact_p": 7.671918274276823e-10
+  },
+  "decision": "NO_VALIDATED_INCREMENTAL_CLAIM",
+  "criteria": {
+    "H1_paired_accuracy_delta_min": 0.1,
+    "H2_delta_auroc_min": 0.02,
+    "dual_primary_interval_level": 0.975,
+    "min_scorable_pairs": 150,
+    "min_natural_task_clusters": 150,
+    "min_natural_common_fraction": 0.8,
+    "min_natural_outcome_class_count": 30,
+    "not_human_validation": true
+  }
+}

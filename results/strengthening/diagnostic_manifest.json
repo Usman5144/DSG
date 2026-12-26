@@ -1,0 +1,13 @@
+{
+  "archive_sha256": "8a5574fec3e5b823616936eea10b903880867950cbdabe90ac6850f035458c56",
+  "archive_files_verified": 18,
+  "archive_crc": "PASS",
+  "code_sha256": "6ef6c47354a47f795b98b311c41602ed06510cded326ff6db3c69a55409904c9",
+  "seed": 20261218,
+  "bootstrap_draws": 2000,
+  "protocol": "post-hoc descriptive, nominal 95% paired task-cluster CIs; no multiplicity correction; fixed original predictions; no claims of confirmatory significance",
+  "scores": "saved calibrated probabilities; not raw unit scores; compare correctness ranking, not physical graph overlap",
+  "within_task": "only positive-v-negative natural response pairs for the same task; ties half; pair-weighted primary diagnostic, unweighted mixed-task macro also reported; different generators can still differ systematically",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

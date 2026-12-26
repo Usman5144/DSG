@@ -1,0 +1,22 @@
+# DSG-STRUCT v1 — prospective focused extension (20 December 2026)
+
+Status: protocol proposal and annotation-only feasibility inventory. No new reader outcomes or structural gains have been measured. Freeze final cohort and confirm this protocol before scoring. Main 630-task / ten-generator and completed published baseline panel (3 × 6513) remain unchanged. No paid calls.
+
+## Question and primary endpoint
+Can exact overlap-aware aggregation add decision-predictive value when alternative evidence routes share units? Primary reader: original frozen RoBERTa-large-MNLI. Secondary: original DeBERTa-v3-base. Primary endpoint: held-out AUROC difference between matched learned DSG and strongest non-exact alternative (flat, max route product, naive union), chosen by grouped development OOF AUROC; same inputs, model family, standardization, C=1. Practical target +0.02 AUROC, paired 95% task-cluster bootstrap lower >0, seed 20261220, 2,000 draws, at least 150 held-out overlap claim clusters, >=80% planned common rows, >=30 correct and incorrect per reader for primary assessability. Report all individual comparisons and Brier, AUPRC, raw rankings and attrition. No testing-based model choice. If feasibility/power insufficient, report as exploratory, not a confirmatory success. Preserve original H2 negative finding. Exact-vs-naive contrast is particularly diagnostic; a win only over flat does not establish benefit of overlap correction itself.
+
+## Cohort, stage gates
+Aim 200 new overlap claims (50 project dev / 150 held-out), and a disjoint-route negative-control subset if feasible, budget decided before inference. Annotation inventory scans original FEVER train and public shared-task dev, excludes all original 630 claim identities/normalized texts and original FEVER source-page IDs. Remove dominated routes, exclude invalid/NEI, enforce <=12 units/routes and <=60 claim words. Inventory is not a final cohort: recover exact released text, validate source release, exclude duplicate claims and all within/across cohort shared source pages, enforce original source/reference/length constraints, independently review route grounding where possible. Split by released source split (train/dev) and source pages. Rank by fixed hash, balance label and structural strata independent of outcomes. If quota impossible, document counts before deciding revised protocol; no cherry-picking.
+
+## Variants and diagnostics
+Plan four new variants per claim: controlled complete and equal-cardinality no-complete-annotated-route subsets (length ratio <=1.5), and two local natural evidence briefs using frozen small local generators if feasible. No generator sees gold verdict or route membership. Controlled extraction with binary coverage tests completeness, not soft overlap correction; natural briefs and fractional coverage test the actual distinction between exact and naive. Compare original fixed coverage judge, dev-only calibrated unit coverage if independent unit labels acquired, and oracle coverage on extractive controls. Do not label AI-assisted annotations as human. Topology perturbations are computational controls, not alternative valid annotations: preserve unit scores and route count/sizes, degree-preserving swaps where feasible, fixed seed, report swap feasibility and results. Compare only with independently observed reader outcomes. Synthetic analytic fixtures separately validate mathematics, not empirical utility.
+
+## Execution order
+0. Local annotation-only inventory: no network, inference, calls, DB, original writes.
+1. Inspect eligibility, provenance, text availability; freeze cohort, case design, dev/test separation and hashes.
+2. Reuse original pinned local models and environment without installation/updates; run dev pilot on new cases only. Establish final bounded workload and checks before held-out execution.
+3. Checkpoint new local inference only; no paid calls. No score-dependent stopping or retries; retain failure counts.
+4. Independent statistical verification; integrate extension as a separate result in paper regardless of direction.
+
+## Coverage quality / external validity
+For natural-text gold unit coverage, independent blinded annotation is desirable; author-only or AI-assisted review is diagnostic only. If unavailable, explicitly separate extractive oracle analysis and automatic soft estimates, no independent human claims. A positive targeted effect is conditional on overlap-enriched FEVER, not population-wide superiority.

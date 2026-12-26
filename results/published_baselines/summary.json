@@ -1,0 +1,91 @@
+{
+  "bootstrap_replicates": 2000,
+  "claim": "supplementary descriptive intervals; no H2 reselection",
+  "complete": true,
+  "counts": [
+    {
+      "common_total": 420,
+      "complete": true,
+      "coverage_common": 1.0,
+      "method": "align",
+      "planned_total": 420,
+      "scored": 420,
+      "split": "controlled"
+    },
+    {
+      "common_total": 2206,
+      "complete": true,
+      "coverage_common": 1.0,
+      "method": "align",
+      "planned_total": 2300,
+      "scored": 2206,
+      "split": "dev"
+    },
+    {
+      "common_total": 3887,
+      "complete": true,
+      "coverage_common": 1.0,
+      "method": "align",
+      "planned_total": 4000,
+      "scored": 3887,
+      "split": "eval"
+    },
+    {
+      "common_total": 420,
+      "complete": true,
+      "coverage_common": 1.0,
+      "method": "mini",
+      "planned_total": 420,
+      "scored": 420,
+      "split": "controlled"
+    },
+    {
+      "common_total": 2206,
+      "complete": true,
+      "coverage_common": 1.0,
+      "method": "mini",
+      "planned_total": 2300,
+      "scored": 2206,
+      "split": "dev"
+    },
+    {
+      "common_total": 3887,
+      "complete": true,
+      "coverage_common": 1.0,
+      "method": "mini",
+      "planned_total": 4000,
+      "scored": 3887,
+      "split": "eval"
+    },
+    {
+      "common_total": 420,
+      "complete": true,
+      "coverage_common": 1.0,
+      "method": "bart",
+      "planned_total": 420,
+      "scored": 420,
+      "split": "controlled"
+    },
+    {
+      "common_total": 2206,
+      "complete": true,
+      "coverage_common": 1.0,
+      "method": "bart",
+      "planned_total": 2300,
+      "scored": 2206,
+      "split": "dev"
+    },
+    {
+      "common_total": 3887,
+      "complete": true,
+      "coverage_common": 1.0,
+      "method": "bart",
+      "planned_total": 4000,
+      "scored": 3887,
+      "split": "eval"
+    }
+  ],
+  "primary_unchanged": true,
+  "seed": 20261218,
+  "synthetic_test_only": false
+}

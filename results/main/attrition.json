@@ -1,0 +1,68 @@
+{
+  "all_planned": 8214,
+  "by_kind_status": [
+    {
+      "kind": "controlled_complete",
+      "status": "COMPLETE",
+      "count": 327
+    },
+    {
+      "kind": "controlled_incomplete",
+      "status": "COMPLETE",
+      "count": 327
+    },
+    {
+      "kind": "full_source",
+      "status": "COMPLETE",
+      "count": 630
+    },
+    {
+      "kind": "natural",
+      "status": "COMPLETE",
+      "count": 6094
+    },
+    {
+      "kind": "natural",
+      "status": "FAILED",
+      "count": 201
+    },
+    {
+      "kind": "natural",
+      "status": "UNKNOWN",
+      "count": 5
+    },
+    {
+      "kind": "no_context",
+      "status": "COMPLETE",
+      "count": 630
+    }
+  ],
+  "scoring_status": {
+    "nli": {
+      "COMPLETE": 8003,
+      "NOT_RUN": 206,
+      "UNSCORABLE": 5
+    },
+    "lexical": {
+      "COMPLETE": 8008,
+      "NOT_RUN": 206
+    },
+    "summac": {
+      "NOT_RUN": 1466,
+      "COMPLETE": 6748
+    },
+    "direct": {
+      "COMPLETE": 8006,
+      "NOT_RUN": 206,
+      "UNSCORABLE": 2
+    },
+    "reader1": {
+      "COMPLETE": 8008,
+      "NOT_RUN": 206
+    },
+    "reader2": {
+      "COMPLETE": 8008,
+      "NOT_RUN": 206
+    }
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "pairs": {
+    "main/all": {
+      "n": 210,
+      "max_product": [
+        0.9285714285714286,
+        0.8904761904761904,
+        0.9619047619047619
+      ],
+      "bottleneck": [
+        0.9142857142857143,
+        0.8714285714285714,
+        0.9476190476190476
+      ],
+      "max_mean": [
+        0.9047619047619048,
+        0.8665476190476191,
+        0.9428571428571428
+      ],
+      "threshold_0.5": [
+        0.65,
+        0.6190476190476191,
+        0.680952380952381
+      ],
+      "threshold_0.9": [
+        0.8333333333333334,
+        0.8,
+        0.8666666666666667
+      ],
+      "flat_mean": [
+        0.3523809523809524,
+        0.2857142857142857,
+        0.41904761904761906
+      ],
+      "reader1": [
+        0.21904761904761905,
+        0.1523809523809524,
+        0.2857142857142857
+      ],
+      "reader2": [
+        0.21428571428571427,
+        0.1523809523809524,
+        0.2761904761904762
+      ]
+    },
+    "main/multi": {
+      "n": 59,
+      "max_product": [
+        0.8813559322033898,
+        0.7966101694915254,
+        0.9491525423728814
+      ],
+      "bottleneck": [
+        0.8813559322033898,
+        0.7966101694915254,
+        0.9491525423728814
+      ],
+      "max_mean": [
+        0.8983050847457628,
+        0.8135593220338984,
+        0.9661016949152542
+      ],
+      "threshold_0.5": [
+        0.6186440677966102,
+        0.5677966101694916,
+        0.6779661016949152
+      ],
+      "threshold_0.9": [
+        0.7711864406779662,
+        0.711864406779661,
+        0.8305084745762712
+      ],
+      "flat_mean": [
+        0.3898305084745763,
+        0.2711864406779661,
+        0.5084745762711864
+      ],
+      "reader1": [
+        0.1864406779661017,
+        0.06779661016949153,
+        0.3050847457627119
+      ],
+      "reader2": [
+        0.1694915254237288,
+        0.0847457627118644,
+        0.2711864406779661
+      ]
+    },
+    "main/fever": {
+      "n": 200,
+      "max_product": [
+        0.925,
+        0.885,
+        0.955
+      ],
+      "bottleneck": [
+        0.91,
+        0.865,
+        0.945
+      ],
+      "max_mean": [
+        0.9,
+        0.855,
+        0.94
+      ],
+      "threshold_0.5": [
+        0.635,
+        0.605,
+        0.665
+      ],
+      "threshold_0.9": [
+        0.8275,
+        0.7925,
+        0.86
+      ],
+      "flat_mean": [
+        0.335,
+        0.27,
+        0.4
+      ],
+      "reader1": [
+        0.215,
+        0.15,
+        0.28
+      ],
+      "reader2": [
+        0.205,
+        0.14,
+        0.265
+      ]
+    },
+    "main/scifact": {
+      "n": 10,
+      "max_product": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "bottleneck": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "max_mean": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "threshold_0.5": [
+        0.95,
+        0.85,
+        1.0
+      ],
+      "threshold_0.9": [
+        0.95,
+        0.85,
+        1.0
+      ],
+      "flat_mean": [
+        0.7,
+        0.4,
+        1.0
+      ],
+      "reader1": [
+        0.3,
+        -0.1,
+        0.7
+      ],
+      "reader2": [
+        0.4,
+        0.1,
+        0.7
+      ]
+    },
+    "overlap/all": {
+      "n": 150,
+      "max_product": [
+        0.9333333333333333,
+        0.8866666666666667,
+        0.9733333333333334
+      ],
+      "bottleneck": [
+        0.9133333333333333,
+        0.8666666666666667,
+        0.9533333333333334
+      ],
+      "max_mean": [
+        0.9266666666666666,
+        0.8866666666666667,
+        0.9666666666666667
+      ],
+      "threshold_0.5": [
+        0.63,
+        0.5933333333333334,
+        0.6633333333333333
+      ],
+      "threshold_0.9": [
+        0.8166666666666667,
+        0.7766666666666666,
+        0.8566666666666667
+      ],
+      "flat_mean": [
+        0.42,
+        0.3466666666666667,
+        0.5
+      ],
+      "reader1": [
+        0.3,
+        0.22,
+        0.38
+      ],
+      "reader2": [
+        0.30666666666666664,
+        0.22666666666666666,
+        0.38666666666666666
+      ]
+    },
+    "overlap/multi": {
+      "n": 128,
+      "max_product": [
+        0.921875,
+        0.875,
+        0.9609375
+      ],
+      "bottleneck": [
+        0.8984375,
+        0.84375,
+        0.9453125
+      ],
+      "max_mean": [
+        0.921875,
+        0.875,
+        0.96875
+      ],
+      "threshold_0.5": [
+        0.6171875,
+        0.58203125,
+        0.65625
+      ],
+      "threshold_0.9": [
+        0.796875,
+        0.75390625,
+        0.83984375
+      ],
+      "flat_mean": [
+        0.3984375,
+        0.3125,
+        0.484375
+      ],
+      "reader1": [
+        0.2890625,
+        0.203125,
+        0.3828125
+      ],
+      "reader2": [
+        0.3046875,
+        0.2109375,
+        0.3984375
+      ]
+    },
+    "overlap/fever": {
+      "n": 150,
+      "max_product": [
+        0.9333333333333333,
+        0.8933333333333333,
+        0.9733333333333334
+      ],
+      "bottleneck": [
+        0.9133333333333333,
+        0.8666666666666667,
+        0.9533333333333334
+      ],
+      "max_mean": [
+        0.9266666666666666,
+        0.8865000000000001,
+        0.9666666666666667
+      ],
+      "threshold_0.5": [
+        0.63,
+        0.5933333333333334,
+        0.6666666666666666
+      ],
+      "threshold_0.9": [
+        0.8166666666666667,
+        0.7766666666666666,
+        0.8533333333333334
+      ],
+      "flat_mean": [
+        0.42,
+        0.34,
+        0.5
+      ],
+      "reader1": [
+        0.3,
+        0.22,
+        0.38
+      ],
+      "reader2": [
+        0.30666666666666664,
+        0.22,
+        0.3933333333333333
+      ]
+    },
+    "main/no_lexical_advantage": {
+      "n": 88,
+      "reader1": [
+        0.09090909090909091,
+        -0.011363636363636364,
+        0.19318181818181818
+      ],
+      "reader2": [
+        0.07954545454545454,
+        0.0,
+        0.1590909090909091
+      ]
+    },
+    "overlap/no_lexical_advantage": {
+      "n": 50,
+      "reader1": [
+        0.18,
+        0.06,
+        0.3
+      ],
+      "reader2": [
+        0.08,
+        -0.04,
+        0.2
+      ]
+    }
+  },
+  "split_audit": {
+    "main_dev_vs_eval": {
+      "claim_ids": 0,
+      "documents": 0,
+      "normalized_claims": 0
+    },
+    "main_vs_struct": {
+      "claim_ids": 0,
+      "documents": 0,
+      "normalized_claims": 0
+    },
+    "struct_dev_vs_eval": {
+      "claim_ids": 0,
+      "documents": 0,
+      "normalized_claims": 0
+    }
+  },
+  "natural_selection": {
+    "reader1/dsg_soft": {
+      "claims": 400,
+      "uniform": 0.8246815476190477,
+      "selected": 0.83,
+      "oracle": 0.9875,
+      "lift_ci": [
+        0.005318452380952378,
+        -0.022303546626984132,
+        0.031475322420634916
+      ]
+    },
+    "reader1/max_route_product": {
+      "claims": 400,
+      "uniform": 0.8246815476190477,
+      "selected": 0.84,
+      "oracle": 0.9875,
+      "lift_ci": [
+        0.015318452380952377,
+        -0.012579712301587305,
+        0.04265481150793649
+      ]
+    },
+    "reader1/max_route_min": {
+      "claims": 400,
+      "uniform": 0.8246815476190477,
+      "selected": 0.84,
+      "oracle": 0.9875,
+      "lift_ci": [
+        0.015318452380952377,
+        -0.01206101190476191,
+        0.041013169642857145
+      ]
+    },
+    "reader1/cfr": {
+      "claims": 400,
+      "uniform": 0.8246815476190477,
+      "selected": 0.8375,
+      "oracle": 0.9875,
+      "lift_ci": [
+        0.012818452380952377,
+        -0.014045659722222223,
+        0.03742460317460315
+      ]
+    },
+    "reader1/direct_sufficiency": {
+      "claims": 400,
+      "uniform": 0.8246815476190477,
+      "selected": 0.6625,
+      "oracle": 0.9875,
+      "lift_ci": [
+        -0.1621815476190476,
+        -0.20441356646825398,
+        -0.12127130456349207
+      ]
+    },
+    "reader1/learned_flat": {
+      "claims": 400,
+      "uniform": 0.8246815476190477,
+      "selected": 0.89,
+      "oracle": 0.9875,
+      "lift_ci": [
+        0.06531845238095238,
+        0.044259499007936506,
+        0.08774593253968253
+      ]
+    },
+    "reader1/learned_dsg": {
+      "claims": 400,
+      "uniform": 0.8246815476190477,
+      "selected": 0.89,
+      "oracle": 0.9875,
+      "lift_ci": [
+        0.06531845238095238,
+        0.04290664682539683,
+        0.08798968253968253
+      ]
+    },
+    "reader1/selection_exact_minus_flat": {
+      "claims": 400,
+      "delta_ci": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "reader1/claim_macro_delta": {
+      "claims": 249,
+      "delta_ci": [
+        -0.0011713520749665328,
+        -0.0028451106011346977,
+        0.0001593676292471472
+      ]
+    },
+    "reader2/dsg_soft": {
+      "claims": 400,
+      "uniform": 0.6945039682539683,
+      "selected": 0.7045833333333333,
+      "oracle": 0.96,
+      "lift_ci": [
+        0.010079365079365075,
+        -0.022192013888888893,
+        0.041260193452380835
+      ]
+    },
+    "reader2/max_route_product": {
+      "claims": 400,
+      "uniform": 0.6945039682539683,
+      "selected": 0.715,
+      "oracle": 0.96,
+      "lift_ci": [
+        0.020496031746031745,
+        -0.013189856150793652,
+        0.05335801091269841
+      ]
+    },
+    "reader2/max_route_min": {
+      "claims": 400,
+      "uniform": 0.6945039682539683,
+      "selected": 0.715,
+      "oracle": 0.96,
+      "lift_ci": [
+        0.020496031746031745,
+        -0.012343948412698416,
+        0.05358377976190473
+      ]
+    },
+    "reader2/cfr": {
+      "claims": 400,
+      "uniform": 0.6945039682539683,
+      "selected": 0.715,
+      "oracle": 0.96,
+      "lift_ci": [
+        0.02049603174603174,
+        -0.011910689484126989,
+        0.051440997023809526
+      ]
+    },
+    "reader2/direct_sufficiency": {
+      "claims": 400,
+      "uniform": 0.6945039682539683,
+      "selected": 0.4925,
+      "oracle": 0.96,
+      "lift_ci": [
+        -0.20200396825396827,
+        -0.25121671626984127,
+        -0.1558294890873016
+      ]
+    },
+    "reader2/learned_flat": {
+      "claims": 400,
+      "uniform": 0.6945039682539683,
+      "selected": 0.78,
+      "oracle": 0.96,
+      "lift_ci": [
+        0.08549603174603174,
+        0.05610607638888889,
+        0.11562579365079362
+      ]
+    },
+    "reader2/learned_dsg": {
+      "claims": 400,
+      "uniform": 0.6945039682539683,
+      "selected": 0.7875,
+      "oracle": 0.96,
+      "lift_ci": [
+        0.09299603174603174,
+        0.06434950396825398,
+        0.12099340277777779
+      ]
+    },
+    "reader2/selection_exact_minus_flat": {
+      "claims": 400,
+      "delta_ci": [
+        0.0075,
+        -0.0025,
+        0.02
+      ]
+    },
+    "reader2/claim_macro_delta": {
+      "claims": 330,
+      "delta_ci": [
+        -0.0018756613756613762,
+        -0.006671882515632517,
+        0.0029041185666185626
+      ]
+    }
+  },
+  "paired_prediction_transitions": {
+    "main/reader1": {
+      "neutral -> entailment": 28,
+      "neutral -> neutral": 12,
+      "entailment -> entailment": 59,
+      "entailment -> neutral": 3,
+      "contradiction -> entailment": 10,
+      "entailment -> contradiction": 2,
+      "contradiction -> neutral": 4,
+      "contradiction -> contradiction": 77,
+      "neutral -> contradiction": 15
+    },
+    "main/reader2": {
+      "contradiction -> entailment": 5,
+      "neutral -> neutral": 12,
+      "entailment -> entailment": 62,
+      "neutral -> entailment": 29,
+      "entailment -> neutral": 4,
+      "contradiction -> contradiction": 82,
+      "contradiction -> neutral": 1,
+      "entailment -> contradiction": 1,
+      "neutral -> contradiction": 14
+    },
+    "overlap/reader1": {
+      "entailment -> entailment": 59,
+      "neutral -> entailment": 40,
+      "contradiction -> contradiction": 32,
+      "neutral -> contradiction": 8,
+      "contradiction -> entailment": 7,
+      "neutral -> neutral": 3,
+      "entailment -> contradiction": 1
+    },
+    "overlap/reader2": {
+      "entailment -> entailment": 52,
+      "neutral -> entailment": 43,
+      "contradiction -> neutral": 4,
+      "contradiction -> contradiction": 30,
+      "contradiction -> entailment": 6,
+      "neutral -> neutral": 4,
+      "entailment -> contradiction": 2,
+      "neutral -> contradiction": 8,
+      "entailment -> neutral": 1
+    }
+  },
+  "heldout_status": {
+    "('gpt-6.2-sol', 'COMPLETE')": 400,
+    "('deepseek-v4-pro', 'COMPLETE')": 399,
+    "('deepseek-v4-pro', 'FAILED')": 1,
+    "('grok-4.3', 'COMPLETE')": 400,
+    "('kimi-k2.6', 'COMPLETE')": 400,
+    "('qwen4-max', 'COMPLETE')": 398,
+    "('qwen4-max', 'FAILED')": 2,
+    "('MiniMax-M4', 'COMPLETE')": 378,
+    "('MiniMax-M4', 'FAILED')": 20,
+    "('MiniMax-M4', 'UNKNOWN')": 2,
+    "('mimo-v2.6-pro', 'COMPLETE')": 395,
+    "('mimo-v2.6-pro', 'FAILED')": 5,
+    "('gpt-6.3-astra', 'COMPLETE')": 399,
+    "('gpt-6.3-astra', 'UNKNOWN')": 1,
+    "('Qwen/Qwen2.5-1.5B-Instruct', 'COMPLETE')": 325,
+    "('HuggingFaceTB/SmolLM2-1.7B-Instruct', 'COMPLETE')": 393,
+    "('Qwen/Qwen2.5-1.5B-Instruct', 'FAILED')": 75,
+    "('HuggingFaceTB/SmolLM2-1.7B-Instruct', 'FAILED')": 7
+  }
+}

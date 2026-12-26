@@ -1,0 +1,1108 @@
+{
+  "archive_sha256": "0b14b80fac0810f138ae322814a5ac084ab5811c0684dd44ba7b9f8eb14cbefe",
+  "tasks_sha256": "389c6e49f059c37080cbae22f38b93682ca711aece022aae8276beb90c406a22",
+  "status": [
+    {
+      "stage": "generation",
+      "status": "COMPLETE",
+      "n": 1004
+    },
+    {
+      "stage": "generation",
+      "status": "FAILED_LENGTH",
+      "n": 28
+    },
+    {
+      "stage": "judge",
+      "status": "COMPLETE",
+      "n": 1004
+    },
+    {
+      "stage": "judge",
+      "status": "SKIP_GENERATION_FAILED",
+      "n": 28
+    },
+    {
+      "stage": "reader1",
+      "status": "COMPLETE",
+      "n": 1004
+    },
+    {
+      "stage": "reader1",
+      "status": "SKIP_GENERATION_FAILED",
+      "n": 28
+    },
+    {
+      "stage": "reader2",
+      "status": "COMPLETE",
+      "n": 1004
+    },
+    {
+      "stage": "reader2",
+      "status": "SKIP_GENERATION_FAILED",
+      "n": 28
+    }
+  ],
+  "attrition": [
+    {
+      "split": "dev_overlap",
+      "kind": "complete",
+      "status": "COMPLETE",
+      "n": 50
+    },
+    {
+      "split": "dev_overlap",
+      "kind": "incomplete",
+      "status": "COMPLETE",
+      "n": 50
+    },
+    {
+      "split": "dev_overlap",
+      "kind": "qwen",
+      "status": "COMPLETE",
+      "n": 47
+    },
+    {
+      "split": "dev_overlap",
+      "kind": "qwen",
+      "status": "FAILED_LENGTH",
+      "n": 3
+    },
+    {
+      "split": "dev_overlap",
+      "kind": "smol",
+      "status": "COMPLETE",
+      "n": 49
+    },
+    {
+      "split": "dev_overlap",
+      "kind": "smol",
+      "status": "FAILED_LENGTH",
+      "n": 1
+    },
+    {
+      "split": "eval_disjoint",
+      "kind": "complete",
+      "status": "COMPLETE",
+      "n": 50
+    },
+    {
+      "split": "eval_disjoint",
+      "kind": "incomplete",
+      "status": "COMPLETE",
+      "n": 50
+    },
+    {
+      "split": "eval_disjoint",
+      "kind": "qwen",
+      "status": "COMPLETE",
+      "n": 47
+    },
+    {
+      "split": "eval_disjoint",
+      "kind": "qwen",
+      "status": "FAILED_LENGTH",
+      "n": 3
+    },
+    {
+      "split": "eval_disjoint",
+      "kind": "smol",
+      "status": "COMPLETE",
+      "n": 48
+    },
+    {
+      "split": "eval_disjoint",
+      "kind": "smol",
+      "status": "FAILED_LENGTH",
+      "n": 2
+    },
+    {
+      "split": "eval_overlap",
+      "kind": "complete",
+      "status": "COMPLETE",
+      "n": 150
+    },
+    {
+      "split": "eval_overlap",
+      "kind": "incomplete",
+      "status": "COMPLETE",
+      "n": 150
+    },
+    {
+      "split": "eval_overlap",
+      "kind": "qwen",
+      "status": "COMPLETE",
+      "n": 136
+    },
+    {
+      "split": "eval_overlap",
+      "kind": "qwen",
+      "status": "FAILED_LENGTH",
+      "n": 14
+    },
+    {
+      "split": "eval_overlap",
+      "kind": "smol",
+      "status": "COMPLETE",
+      "n": 145
+    },
+    {
+      "split": "eval_overlap",
+      "kind": "smol",
+      "status": "FAILED_LENGTH",
+      "n": 5
+    },
+    {
+      "split": "external_overlap",
+      "kind": "complete",
+      "status": "COMPLETE",
+      "n": 8
+    },
+    {
+      "split": "external_overlap",
+      "kind": "incomplete",
+      "status": "COMPLETE",
+      "n": 8
+    },
+    {
+      "split": "external_overlap",
+      "kind": "qwen",
+      "status": "COMPLETE",
+      "n": 8
+    },
+    {
+      "split": "external_overlap",
+      "kind": "smol",
+      "status": "COMPLETE",
+      "n": 8
+    }
+  ],
+  "readers": {
+    "reader1": {
+      "dev": {
+        "folds": 5,
+        "auroc": {
+          "flat": 0.6953125,
+          "max_route": 0.7296874999999999,
+          "naive_union": 0.72265625,
+          "exact": 0.725
+        },
+        "selected_non_exact": "max_route"
+      },
+      "splits": {
+        "eval_overlap": {
+          "n": 281,
+          "tasks": 150,
+          "correct": 215,
+          "incorrect": 66,
+          "metrics": {
+            "flat": {
+              "auroc": 0.6876673713883017,
+              "auprc": 0.877191170895441,
+              "brier": 0.1739366842906198
+            },
+            "max_route": {
+              "auroc": 0.6651867512332629,
+              "auprc": 0.869641084181994,
+              "brier": 0.1798461893321375
+            },
+            "naive_union": {
+              "auroc": 0.6678646934460888,
+              "auprc": 0.8710317263676275,
+              "brier": 0.178772734305573
+            },
+            "exact": {
+              "auroc": 0.6614517265680057,
+              "auprc": 0.8667179183299476,
+              "brier": 0.18015097300747202
+            }
+          },
+          "raw_auroc": {
+            "max_route": 0.5835799859055673,
+            "naive_union": 0.612262156448203,
+            "exact": 0.6010570824524313
+          },
+          "calibrated_unit_features_exploratory": {
+            "flat": {
+              "auroc": 0.6634249471458774,
+              "auprc": 0.8688178745238591,
+              "brier": 0.1772350455422496
+            },
+            "max_route": {
+              "auroc": 0.6503875968992248,
+              "auprc": 0.8642991277565143,
+              "brier": 0.18154373689415756
+            },
+            "naive_union": {
+              "auroc": 0.6524312896405919,
+              "auprc": 0.8649694679293363,
+              "brier": 0.18114313558291914
+            },
+            "exact": {
+              "auroc": 0.6517970401691332,
+              "auprc": 0.8648406088117137,
+              "brier": 0.1815774009766448
+            }
+          },
+          "exact_vs": {
+            "flat": {
+              "delta": -0.026215644820296036,
+              "ci95": [
+                -0.05767721861471868,
+                0.007169342098557874
+              ],
+              "replicates": 2000
+            },
+            "max_route": {
+              "delta": -0.003735024665257214,
+              "ci95": [
+                -0.010071881091617963,
+                0.0024754302121033373
+              ],
+              "replicates": 2000
+            },
+            "naive_union": {
+              "delta": -0.006412966878083126,
+              "ci95": [
+                -0.011796718840498557,
+                -0.0005279854468192202
+              ],
+              "replicates": 2000
+            }
+          },
+          "shuffle_diagnostic": {
+            "rows": 139,
+            "claims": 76,
+            "original": 0.691468253968254,
+            "shuffled": 0.7251984126984127,
+            "paired": {
+              "delta": -0.03373015873015872,
+              "ci95": [
+                -0.08941788411866795,
+                0.010611099775555974
+              ],
+              "replicates": 2000
+            }
+          },
+          "gate": {
+            "task_clusters": true,
+            "coverage": true,
+            "class_counts": true,
+            "effect": false,
+            "lower_ci": false,
+            "pass": false
+          }
+        },
+        "eval_disjoint": {
+          "n": 95,
+          "tasks": 50,
+          "correct": 83,
+          "incorrect": 12,
+          "metrics": {
+            "flat": {
+              "auroc": 0.7068273092369478,
+              "auprc": 0.9411849747929797,
+              "brier": 0.11599899611259329
+            },
+            "max_route": {
+              "auroc": 0.6214859437751004,
+              "auprc": 0.9071515525078726,
+              "brier": 0.12357623590496683
+            },
+            "naive_union": {
+              "auroc": 0.6244979919678715,
+              "auprc": 0.9080596023603835,
+              "brier": 0.12426784647943538
+            },
+            "exact": {
+              "auroc": 0.6204819277108433,
+              "auprc": 0.9070375415053435,
+              "brier": 0.12391392462680884
+            }
+          },
+          "raw_auroc": {
+            "max_route": 0.5813253012048193,
+            "naive_union": 0.6134538152610441,
+            "exact": 0.6134538152610441
+          },
+          "calibrated_unit_features_exploratory": {
+            "flat": {
+              "auroc": 0.6857429718875502,
+              "auprc": 0.9311097108183396,
+              "brier": 0.1283600813030832
+            },
+            "max_route": {
+              "auroc": 0.643574297188755,
+              "auprc": 0.9226821180176664,
+              "brier": 0.13405896585148744
+            },
+            "naive_union": {
+              "auroc": 0.6455823293172691,
+              "auprc": 0.9229911314620813,
+              "brier": 0.13249750246542916
+            },
+            "exact": {
+              "auroc": 0.6475903614457832,
+              "auprc": 0.9228238531126082,
+              "brier": 0.1321729611136735
+            }
+          },
+          "exact_vs": {
+            "flat": {
+              "delta": -0.08634538152610449,
+              "ci95": [
+                -0.19444444444444442,
+                -0.0028246508762322623
+              ],
+              "replicates": 2000
+            },
+            "max_route": {
+              "delta": -0.0010040160642570406,
+              "ci95": [
+                -0.016042780748663055,
+                0.014707693422196457
+              ],
+              "replicates": 2000
+            },
+            "naive_union": {
+              "delta": -0.004016064257028162,
+              "ci95": [
+                -0.014457831325301207,
+                0.0
+              ],
+              "replicates": 2000
+            }
+          },
+          "shuffle_diagnostic": {
+            "rows": 95,
+            "claims": 50,
+            "original": 0.6204819277108433,
+            "shuffled": 0.6927710843373494,
+            "paired": {
+              "delta": -0.07228915662650603,
+              "ci95": [
+                -0.2113223522167487,
+                0.01767485839744653
+              ],
+              "replicates": 2000
+            }
+          }
+        },
+        "external_overlap": {
+          "n": 16,
+          "tasks": 8,
+          "correct": 14,
+          "incorrect": 2,
+          "metrics": {
+            "flat": {
+              "auroc": 0.21428571428571427,
+              "auprc": 0.7915285111713684,
+              "brier": 0.23996050869548857
+            },
+            "max_route": {
+              "auroc": 0.10714285714285714,
+              "auprc": 0.7658482390625249,
+              "brier": 0.22567005340550672
+            },
+            "naive_union": {
+              "auroc": 0.10714285714285714,
+              "auprc": 0.7658482390625249,
+              "brier": 0.2284675995898528
+            },
+            "exact": {
+              "auroc": 0.10714285714285714,
+              "auprc": 0.7658482390625249,
+              "brier": 0.23012259290587664
+            }
+          },
+          "raw_auroc": {
+            "max_route": 0.4642857142857143,
+            "naive_union": 0.5,
+            "exact": 0.5357142857142857
+          },
+          "calibrated_unit_features_exploratory": {
+            "flat": {
+              "auroc": 0.25,
+              "auprc": 0.7984729556158128,
+              "brier": 0.2690371670372317
+            },
+            "max_route": {
+              "auroc": 0.25,
+              "auprc": 0.7984729556158128,
+              "brier": 0.2621018300726423
+            },
+            "naive_union": {
+              "auroc": 0.25,
+              "auprc": 0.7984729556158128,
+              "brier": 0.256659449388142
+            },
+            "exact": {
+              "auroc": 0.25,
+              "auprc": 0.7984729556158128,
+              "brier": 0.2600215650800548
+            }
+          },
+          "exact_vs": {
+            "flat": {
+              "delta": -0.10714285714285714,
+              "ci95": [
+                -0.39999999999999997,
+                0.07142857142857144
+              ],
+              "replicates": 1826
+            },
+            "max_route": {
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "replicates": 1826
+            },
+            "naive_union": {
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "replicates": 1826
+            }
+          }
+        }
+      }
+    },
+    "reader2": {
+      "dev": {
+        "folds": 5,
+        "auroc": {
+          "flat": 0.7664504170528268,
+          "max_route": 0.758109360518999,
+          "naive_union": 0.7405004633920296,
+          "exact": 0.7553290083410565
+        },
+        "selected_non_exact": "flat"
+      },
+      "splits": {
+        "eval_overlap": {
+          "n": 281,
+          "tasks": 150,
+          "correct": 224,
+          "incorrect": 57,
+          "metrics": {
+            "flat": {
+              "auroc": 0.6537437343358395,
+              "auprc": 0.8667506941140477,
+              "brier": 0.1651088798768194
+            },
+            "max_route": {
+              "auroc": 0.6510025062656641,
+              "auprc": 0.8694056929148807,
+              "brier": 0.1649403704080105
+            },
+            "naive_union": {
+              "auroc": 0.6521773182957393,
+              "auprc": 0.8676089960812101,
+              "brier": 0.16482686290704554
+            },
+            "exact": {
+              "auroc": 0.6517857142857142,
+              "auprc": 0.8692390250682263,
+              "brier": 0.1647660811182311
+            }
+          },
+          "raw_auroc": {
+            "max_route": 0.6752819548872181,
+            "naive_union": 0.6958020050125312,
+            "exact": 0.6971334586466166
+          },
+          "calibrated_unit_features_exploratory": {
+            "flat": {
+              "auroc": 0.6648652882205514,
+              "auprc": 0.8743724079081681,
+              "brier": 0.17059712588170448
+            },
+            "max_route": {
+              "auroc": 0.6678414786967419,
+              "auprc": 0.8825936755308472,
+              "brier": 0.1709306937694329
+            },
+            "naive_union": {
+              "auroc": 0.6726190476190477,
+              "auprc": 0.883223813475067,
+              "brier": 0.17060247343610582
+            },
+            "exact": {
+              "auroc": 0.6718358395989975,
+              "auprc": 0.8839305316364633,
+              "brier": 0.1708007180017182
+            }
+          },
+          "exact_vs": {
+            "flat": {
+              "delta": -0.001958020050125353,
+              "ci95": [
+                -0.02205199430199429,
+                0.018421413211653893
+              ],
+              "replicates": 2000
+            },
+            "max_route": {
+              "delta": 0.0007832080200500524,
+              "ci95": [
+                -0.005384071922164538,
+                0.006624215182648378
+              ],
+              "replicates": 2000
+            },
+            "naive_union": {
+              "delta": -0.00039160401002513723,
+              "ci95": [
+                -0.008814767514595465,
+                0.008727314631755035
+              ],
+              "replicates": 2000
+            }
+          },
+          "shuffle_diagnostic": {
+            "rows": 139,
+            "claims": 76,
+            "original": 0.6533494753833736,
+            "shuffled": 0.6440677966101696,
+            "paired": {
+              "delta": 0.009281678773204072,
+              "ci95": [
+                -0.02441004004576662,
+                0.04111210923463884
+              ],
+              "replicates": 2000
+            }
+          },
+          "gate": {
+            "task_clusters": true,
+            "coverage": true,
+            "class_counts": true,
+            "effect": false,
+            "lower_ci": false,
+            "pass": false
+          }
+        },
+        "eval_disjoint": {
+          "n": 95,
+          "tasks": 50,
+          "correct": 79,
+          "incorrect": 16,
+          "metrics": {
+            "flat": {
+              "auroc": 0.6162974683544304,
+              "auprc": 0.8815857321648536,
+              "brier": 0.14517279539633934
+            },
+            "max_route": {
+              "auroc": 0.5870253164556962,
+              "auprc": 0.8762305379672151,
+              "brier": 0.1454114241879066
+            },
+            "naive_union": {
+              "auroc": 0.6004746835443038,
+              "auprc": 0.8786198143810351,
+              "brier": 0.14520597628494844
+            },
+            "exact": {
+              "auroc": 0.5886075949367089,
+              "auprc": 0.8756804712114724,
+              "brier": 0.14496887307180673
+            }
+          },
+          "raw_auroc": {
+            "max_route": 0.6487341772151899,
+            "naive_union": 0.673259493670886,
+            "exact": 0.673259493670886
+          },
+          "calibrated_unit_features_exploratory": {
+            "flat": {
+              "auroc": 0.629746835443038,
+              "auprc": 0.8958057174318422,
+              "brier": 0.1471905348415602
+            },
+            "max_route": {
+              "auroc": 0.6313291139240506,
+              "auprc": 0.8969694678955543,
+              "brier": 0.14726937065145687
+            },
+            "naive_union": {
+              "auroc": 0.6289556962025316,
+              "auprc": 0.8969688417147325,
+              "brier": 0.14764797683169856
+            },
+            "exact": {
+              "auroc": 0.6313291139240506,
+              "auprc": 0.897449916172007,
+              "brier": 0.14692875013857815
+            }
+          },
+          "exact_vs": {
+            "flat": {
+              "delta": -0.027689873417721556,
+              "ci95": [
+                -0.08148526077097507,
+                0.007989474236816537
+              ],
+              "replicates": 2000
+            },
+            "max_route": {
+              "delta": 0.0015822784810126667,
+              "ci95": [
+                -0.010992320932079984,
+                0.013993188590889695
+              ],
+              "replicates": 2000
+            },
+            "naive_union": {
+              "delta": -0.011867088607594889,
+              "ci95": [
+                -0.03146787561178313,
+                0.0023155381944443957
+              ],
+              "replicates": 2000
+            }
+          },
+          "shuffle_diagnostic": {
+            "rows": 95,
+            "claims": 50,
+            "original": 0.5886075949367089,
+            "shuffled": 0.6052215189873418,
+            "paired": {
+              "delta": -0.01661392405063289,
+              "ci95": [
+                -0.09560917433861281,
+                0.04557676422655324
+              ],
+              "replicates": 2000
+            }
+          }
+        },
+        "external_overlap": {
+          "n": 16,
+          "tasks": 8,
+          "correct": 12,
+          "incorrect": 4,
+          "metrics": {
+            "flat": {
+              "auroc": 0.6666666666666667,
+              "auprc": 0.8922681485181485,
+              "brier": 0.23496195769276912
+            },
+            "max_route": {
+              "auroc": 0.5208333333333333,
+              "auprc": 0.8163752913752914,
+              "brier": 0.23112388135993453
+            },
+            "naive_union": {
+              "auroc": 0.6041666666666667,
+              "auprc": 0.849807831057831,
+              "brier": 0.2334222848032049
+            },
+            "exact": {
+              "auroc": 0.5416666666666667,
+              "auprc": 0.8228567728567728,
+              "brier": 0.232279507102712
+            }
+          },
+          "raw_auroc": {
+            "max_route": 0.6041666666666667,
+            "naive_union": 0.7083333333333334,
+            "exact": 0.6666666666666667
+          },
+          "calibrated_unit_features_exploratory": {
+            "flat": {
+              "auroc": 0.6458333333333334,
+              "auprc": 0.8822573260073261,
+              "brier": 0.24034760141798409
+            },
+            "max_route": {
+              "auroc": 0.5208333333333333,
+              "auprc": 0.8288752913752914,
+              "brier": 0.24313734286585073
+            },
+            "naive_union": {
+              "auroc": 0.5625,
+              "auprc": 0.8452774077774077,
+              "brier": 0.24170748574147713
+            },
+            "exact": {
+              "auroc": 0.5416666666666666,
+              "auprc": 0.8353567728567728,
+              "brier": 0.2425630235164038
+            }
+          },
+          "exact_vs": {
+            "flat": {
+              "delta": -0.125,
+              "ci95": [
+                -0.4166666666666667,
+                0.0
+              ],
+              "replicates": 1950
+            },
+            "max_route": {
+              "delta": 0.02083333333333348,
+              "ci95": [
+                0.0,
+                0.1428571428571428
+              ],
+              "replicates": 1950
+            },
+            "naive_union": {
+              "delta": -0.0625,
+              "ci95": [
+                -0.21428571428571425,
+                0.0
+              ],
+              "replicates": 1950
+            }
+          },
+          "shuffle_diagnostic": {
+            "rows": 6,
+            "claims": 3,
+            "original": 1.0,
+            "shuffled": 0.8,
+            "paired": {
+              "delta": 0.19999999999999996,
+              "ci95": [
+                0.19999999999999996,
+                1.0
+              ],
+              "replicates": 1364
+            }
+          }
+        }
+      }
+    }
+  },
+  "topology": {
+    "dev_overlap": {
+      "rows": 96,
+      "claims": 50,
+      "mean_naive_minus_exact": 0.01233040206159376,
+      "gap_gt_0.01": 20,
+      "max_gap": 0.22319940676075528,
+      "shuffle_feasible_claims": 24,
+      "shuffle_feasible_rows": 44,
+      "mean_abs_shuffle_difference": 0.09721239670353068
+    },
+    "eval_overlap": {
+      "rows": 281,
+      "claims": 150,
+      "mean_naive_minus_exact": 0.016046893445446637,
+      "gap_gt_0.01": 70,
+      "max_gap": 0.27011896026574644,
+      "shuffle_feasible_claims": 76,
+      "shuffle_feasible_rows": 139,
+      "mean_abs_shuffle_difference": 0.1012889447775481
+    },
+    "eval_disjoint": {
+      "rows": 95,
+      "claims": 50,
+      "mean_naive_minus_exact": -7.48099499014998e-18,
+      "gap_gt_0.01": 0,
+      "max_gap": 3.3306690738754696e-16,
+      "shuffle_feasible_claims": 50,
+      "shuffle_feasible_rows": 95,
+      "mean_abs_shuffle_difference": 0.10811155339985953
+    },
+    "external_overlap": {
+      "rows": 16,
+      "claims": 8,
+      "mean_naive_minus_exact": 0.026732384241940976,
+      "gap_gt_0.01": 6,
+      "max_gap": 0.14977120200085195,
+      "shuffle_feasible_claims": 3,
+      "shuffle_feasible_rows": 6,
+      "mean_abs_shuffle_difference": 0.14656745440766158
+    }
+  },
+  "coverage": {
+    "dev_overlap": {
+      "unit_rows": 402,
+      "included": 186,
+      "automatic": {
+        "auroc": 0.9568150139386697,
+        "auprc": 0.9409264485220935,
+        "brier": 0.17746110872615553
+      },
+      "calibrated": {
+        "auroc": 0.9568150139386697,
+        "auprc": 0.9409264485220935,
+        "brier": 0.08745676976095935
+      },
+      "mean_included_probability": 0.9694043660676608,
+      "mean_omitted_probability": 0.45786093373640646,
+      "scope": "annotation-coordinate membership; dev fit only, not semantic truth"
+    },
+    "eval_overlap": {
+      "unit_rows": 1246,
+      "included": 576,
+      "automatic": {
+        "auroc": 0.9355125414593698,
+        "auprc": 0.8708607154201173,
+        "brier": 0.19498684560922833
+      },
+      "calibrated": {
+        "auroc": 0.9355125414593698,
+        "auprc": 0.8708607154201173,
+        "brier": 0.09734935552832967
+      },
+      "mean_included_probability": 0.9758869533737501,
+      "mean_omitted_probability": 0.48087417944994715,
+      "scope": "annotation-coordinate membership; dev fit only, not semantic truth"
+    },
+    "eval_disjoint": {
+      "unit_rows": 432,
+      "included": 128,
+      "automatic": {
+        "auroc": 0.968955592105263,
+        "auprc": 0.8399694764773451,
+        "brier": 0.18265798671589828
+      },
+      "calibrated": {
+        "auroc": 0.968955592105263,
+        "auprc": 0.8399694764773451,
+        "brier": 0.06387127632125125
+      },
+      "mean_included_probability": 0.9762641661800444,
+      "mean_omitted_probability": 0.3906743982125159,
+      "scope": "annotation-coordinate membership; dev fit only, not semantic truth"
+    },
+    "external_overlap": {
+      "unit_rows": 66,
+      "included": 34,
+      "automatic": {
+        "auroc": 0.9136029411764706,
+        "auprc": 0.8469942391180237,
+        "brier": 0.21073839178645024
+      },
+      "calibrated": {
+        "auroc": 0.9136029411764706,
+        "auprc": 0.8469942391180237,
+        "brier": 0.10591269492783079
+      },
+      "mean_included_probability": 0.9713603503563825,
+      "mean_omitted_probability": 0.572011144598946,
+      "scope": "annotation-coordinate membership; dev fit only, not semantic truth"
+    }
+  },
+  "controlled": {
+    "reader1": {
+      "dev_overlap": {
+        "pairs": 50,
+        "complete_accuracy": 0.94,
+        "incomplete_accuracy": 0.7,
+        "gain": 0.24,
+        "ci95": [
+          0.12,
+          0.38
+        ],
+        "complete_only": 13,
+        "incomplete_only": 1,
+        "scores": {
+          "max_route": {
+            "preference": 0.98,
+            "mean_delta": 0.26018753641044556
+          },
+          "naive_union": {
+            "preference": 0.84,
+            "mean_delta": 0.14964884696180022
+          },
+          "exact": {
+            "preference": 0.94,
+            "mean_delta": 0.22512762238074593
+          }
+        }
+      },
+      "eval_overlap": {
+        "pairs": 150,
+        "complete_accuracy": 0.9066666666666666,
+        "incomplete_accuracy": 0.6066666666666667,
+        "gain": 0.3,
+        "ci95": [
+          0.22666666666666666,
+          0.38
+        ],
+        "complete_only": 48,
+        "incomplete_only": 3,
+        "scores": {
+          "max_route": {
+            "preference": 0.9333333333333333,
+            "mean_delta": 0.28696430602746914
+          },
+          "naive_union": {
+            "preference": 0.78,
+            "mean_delta": 0.19707586617261963
+          },
+          "exact": {
+            "preference": 0.8933333333333333,
+            "mean_delta": 0.26447140581326667
+          }
+        }
+      },
+      "eval_disjoint": {
+        "pairs": 50,
+        "complete_accuracy": 0.96,
+        "incomplete_accuracy": 0.7,
+        "gain": 0.26,
+        "ci95": [
+          0.14,
+          0.38
+        ],
+        "complete_only": 13,
+        "incomplete_only": 0,
+        "scores": {
+          "max_route": {
+            "preference": 0.98,
+            "mean_delta": 0.3125496564148234
+          },
+          "naive_union": {
+            "preference": 0.86,
+            "mean_delta": 0.2430546467733909
+          },
+          "exact": {
+            "preference": 0.86,
+            "mean_delta": 0.24305464677339092
+          }
+        }
+      },
+      "external_overlap": {
+        "pairs": 8,
+        "complete_accuracy": 1.0,
+        "incomplete_accuracy": 0.75,
+        "gain": 0.25,
+        "ci95": [
+          0.0,
+          0.625
+        ],
+        "complete_only": 2,
+        "incomplete_only": 0,
+        "scores": {
+          "max_route": {
+            "preference": 0.75,
+            "mean_delta": 0.28114535648418715
+          },
+          "naive_union": {
+            "preference": 1.0,
+            "mean_delta": 0.23437378022357053
+          },
+          "exact": {
+            "preference": 1.0,
+            "mean_delta": 0.3074126349027462
+          }
+        }
+      }
+    },
+    "reader2": {
+      "dev_overlap": {
+        "pairs": 50,
+        "complete_accuracy": 0.94,
+        "incomplete_accuracy": 0.68,
+        "gain": 0.26,
+        "ci95": [
+          0.12,
+          0.4
+        ],
+        "complete_only": 15,
+        "incomplete_only": 2,
+        "scores": {
+          "max_route": {
+            "preference": 0.98,
+            "mean_delta": 0.26018753641044556
+          },
+          "naive_union": {
+            "preference": 0.84,
+            "mean_delta": 0.14964884696180022
+          },
+          "exact": {
+            "preference": 0.94,
+            "mean_delta": 0.22512762238074593
+          }
+        }
+      },
+      "eval_overlap": {
+        "pairs": 150,
+        "complete_accuracy": 0.8733333333333333,
+        "incomplete_accuracy": 0.5666666666666667,
+        "gain": 0.30666666666666664,
+        "ci95": [
+          0.22,
+          0.3933333333333333
+        ],
+        "complete_only": 51,
+        "incomplete_only": 5,
+        "scores": {
+          "max_route": {
+            "preference": 0.9333333333333333,
+            "mean_delta": 0.28696430602746914
+          },
+          "naive_union": {
+            "preference": 0.78,
+            "mean_delta": 0.19707586617261963
+          },
+          "exact": {
+            "preference": 0.8933333333333333,
+            "mean_delta": 0.26447140581326667
+          }
+        }
+      },
+      "eval_disjoint": {
+        "pairs": 50,
+        "complete_accuracy": 0.92,
+        "incomplete_accuracy": 0.7,
+        "gain": 0.22,
+        "ci95": [
+          0.06,
+          0.36049999999999727
+        ],
+        "complete_only": 14,
+        "incomplete_only": 3,
+        "scores": {
+          "max_route": {
+            "preference": 0.98,
+            "mean_delta": 0.3125496564148234
+          },
+          "naive_union": {
+            "preference": 0.86,
+            "mean_delta": 0.2430546467733909
+          },
+          "exact": {
+            "preference": 0.86,
+            "mean_delta": 0.24305464677339092
+          }
+        }
+      },
+      "external_overlap": {
+        "pairs": 8,
+        "complete_accuracy": 0.875,
+        "incomplete_accuracy": 0.75,
+        "gain": 0.125,
+        "ci95": [
+          0.0,
+          0.375
+        ],
+        "complete_only": 1,
+        "incomplete_only": 0,
+        "scores": {
+          "max_route": {
+            "preference": 0.75,
+            "mean_delta": 0.28114535648418715
+          },
+          "naive_union": {
+            "preference": 1.0,
+            "mean_delta": 0.23437378022357053
+          },
+          "exact": {
+            "preference": 1.0,
+            "mean_delta": 0.3074126349027462
+          }
+        }
+      }
+    }
+  }
+}

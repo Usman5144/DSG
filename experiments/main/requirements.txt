@@ -1,0 +1,11 @@
+# Python 3.10-3.12; standard PyTorch Apple Silicon wheels. No paid APIs by default.
+numpy>=1.26,<3
+scipy>=1.12,<2
+scikit-learn>=1.4,<2
+torch>=2.6,<3
+transformers>=4.48,<5
+huggingface-hub>=0.28,<1
+sentencepiece>=0.2,<1
+safetensors>=0.5,<1
+rouge-score==0.1.2
+bert-score==0.3.13

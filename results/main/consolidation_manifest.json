@@ -1,0 +1,79 @@
+{
+  "source": {
+    "models": [
+      "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "MiniMax-M4",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "deepseek-v4-pro",
+      "gpt-6.2-sol",
+      "gpt-6.3-astra",
+      "grok-4.3",
+      "kimi-k2.6",
+      "mimo-v2.6-pro",
+      "qwen4-max"
+    ],
+    "response_rows": 8214,
+    "natural_status_counts": {
+      "COMPLETE": 6094,
+      "FAILED": 201,
+      "UNKNOWN": 5
+    },
+    "controls_reused": 1914,
+    "ordered_response_digest": "f1b0a3268be38088fc214f8938a2c45a3e3d052891d2c3b0b5204651cd67972c",
+    "source_sha256": {
+      "results_full_local/run_manifest.json": "b2f6581940f05478b5e523f453f10b4915042b0a1241489a01ed6ca09852fc45",
+      "results_full_local/response_results.jsonl": "44e32f5756688dbdabcb9be204f33bd0ebfd5435ae5625288b63306114415bb3",
+      "results_full_local/tasks.jsonl": "fc9b9a5eae0eb914385eb1abcfacc4ab88f06997bee0031e6ee5b7f22a52ed1e",
+      "results_api_01_gpt-6.2-sol/run_manifest.json": "fd29c5bde383586c6cfa36dbf0e342b7e070fbebd8e3b37d081c748e2c070709",
+      "results_api_01_gpt-6.2-sol/response_results.jsonl": "8d2022086e6991fc44db11cbac60cbb8c3c776bcac559b742f40721fc6366a71",
+      "results_api_12_mimo-v2.6-pro/run_manifest.json": "0eeb65cd0a5226d0b8502c127b6cadc6cbb285e05e9db0720bfc36c826aade46",
+      "results_api_12_mimo-v2.6-pro/response_results.jsonl": "1905df39cd61f25394d7ba5ebbb0d78b7942c74574c1cac0b5bc094806a45ac7",
+      "results_api_12_mimo-v2.6-pro/DSG_API_12_RESULTS.zip": "09eb1b1550a98ff3bfddfb1bf29bdd8a52387c9e52979a99246133f01b2f6a3a",
+      "results_api_07_kimi-k2.6/run_manifest.json": "c96c8c266a9c6aef11e6130936be94c3bf437969fdc80b37e47f25e846033524",
+      "results_api_07_kimi-k2.6/response_results.jsonl": "891bf77b2043180690c5ce52ec04e49d297683d8fa7ae746b2ef23bf35a4bba1",
+      "results_api_07_kimi-k2.6/DSG_API_07_RESULTS.zip": "b00d6b011d90f8ffcc0fb9b2dab7c0419b6d1721b9ddc2b0ad38ce53c2371952",
+      "results_api_04_deepseek-v4-pro/run_manifest.json": "e071a3b4152d7f5f39c85e0fd41bd026f7bdbccc018f589bf7f7866b60831a20",
+      "results_api_04_deepseek-v4-pro/response_results.jsonl": "9c97671483a1222341c1a17f7d57401cfdca3203cf7e0ef0598b13f62b512d05",
+      "results_api_04_deepseek-v4-pro/DSG_API_04_RESULTS.zip": "299f120c98b5de81b7da65ee1a8337c561277817beb6bba2826c3194bde804bf",
+      "results_api_15_gpt-6.3-astra/run_manifest.json": "745cecb4ac317554a80db7e39860b20e0d24d2438976e1027e4b95b0788c32b1",
+      "results_api_15_gpt-6.3-astra/response_results.jsonl": "2352227fb2c3cbd85e6c470a23a689255dc21d9b3077fdf06f2c121e5ace9b02",
+      "results_api_15_gpt-6.3-astra/DSG_API_15_RESULTS.zip": "0005b16c3341c57f9c230247dbcef7df74dc439deac8d6196fbc7047b9269ae7",
+      "results_api_06_grok-4.3/run_manifest.json": "160234040b26eef864b69d2b5ff7b2782888277f09bf1d6ca96405257dd87c92",
+      "results_api_06_grok-4.3/response_results.jsonl": "184462fc73cfd67367fcf1cc7f8ba1104c4f5338bb3d8936cd5451644f66476b",
+      "results_api_06_grok-4.3/DSG_API_06_RESULTS.zip": "a624e71a562772dabeae8a0fbcc5c298b524c92672c939b3935fc6243ffc551c",
+      "results_api_11_MiniMax-M4/run_manifest.json": "a037767ae93aee1ad500d93ab5cfe19a4366bfc6ebf35359e015131c360bda01",
+      "results_api_11_MiniMax-M4/response_results.jsonl": "259130a5577b888a163dcc8255158fba9f4c50beedbf32df131cc74edcd1bf56",
+      "results_api_11_MiniMax-M4/DSG_API_11_RESULTS.zip": "fa45bc8a35535099577d04270884bda1d39b0274ac7c93ed6406f9412f680959",
+      "results_api_10_qwen4-max/run_manifest.json": "384eb058a6aa25ae1cc5f506cbd3e4d2e771f9149a837161b502de027dd50270",
+      "results_api_10_qwen4-max/response_results.jsonl": "de67707362feeaaf62f5291bc46b5ff500ecdb28d972f334c2d2aae56062b3f1",
+      "results_api_10_qwen4-max/DSG_API_10_RESULTS.zip": "f56e37c75e8ded17da76a3d240a79cf30111c0f4e0d02627bf2c1bc019540d50"
+    },
+    "analysis_code_sha256": {
+      "analysis.py": "23ed19646e07afaaa77ae55efc5a2eefa01412519b09cd96e0b6f14224560043",
+      "run_claude.py": "7a205b7ba5982a1c42733c3b70911b91df9a963fcd7e658a06aa9deb36e58f54",
+      "strengthen_helpers.py": "80d8524ca17ad1b48dffd539c3fb125b8e39b3f10c8f9a6cdfb6b3bc778826b2",
+      "original_model_fits.json": "7c8797c393175908a6ee8c7607101be44a4f061cf56bf698b5ecf6cc48824147"
+    }
+  },
+  "files": {
+    "RESULTS.md": "07d33af9a25ff290b0187c515e619e4b80912b03830d922a02f89f2260581feb",
+    "all_baseline_bootstrap.csv": "2aef813400813b3628fc20c2c40139c25dbe8c6fb54b7a531319ecb1ac61231e",
+    "attrition.json": "f10e5ded1af23bb2818454f99007bf63bbf01221e876867738f34d9c395ee68f",
+    "controlled_metric_comparison.csv": "3697f1ff3c3191392c099c4e6957247afccfffac8919680ab6d0a210d3dc3d8b",
+    "controlled_pair_details.csv": "36f2149bf8c85344c65d7495c6344e29dc3212135889bfab836c91a3af3b42ad",
+    "controlled_pairs.csv": "ba530da80bfca24439697f14b81f2f5aaa7c0d6bf3effbc22d142ac0ba5d6342",
+    "feature_ablations.csv": "843fb9a47c0fdafe26c5e51a494fcffaf94de2a63a0382f14a6e073dc8406613",
+    "heldout_predictions.csv": "f881d617cd04a0886c742fc412c3d238223d801b285db7ada4917c2c34edb91a",
+    "local_to_api_transfer.csv": "94038a539c997270d5c6d82210e24251b11642fe95be88d0002502f6064352c7",
+    "macro_auroc.csv": "b8ab664c3747b8b303366905c84145369583bf7896911023179c25d7bb69b209",
+    "model_fits.json": "3609a6bf10edb005cfabad47ee8af6359eab3f74e1ec2729c8b20dc2958f1597",
+    "predictive_metrics.csv": "e22a9ba84eb1362bdbda57942c2743f597b06c09cfc533a2c694c38b40edc2f8",
+    "primary_results.json": "7b0a5d4bba7bfeb0a02bfa55526888d2f705a428e863fd9fff82e43d535d22bf",
+    "reader_counts.csv": "7c5d9272d51c2960223f75c2bf78036306e60bfcc54ddf3cb66e35fd9937a1e5",
+    "supplementary_bootstrap.csv": "847f7592d3e6b81341d23e7479af39725fe8efc70595b7fbc757b83a02b820c1",
+    "supplementary_predictions.csv": "cbeeb78365b79b920905517e110024014141d092eab359b262f2eb458c65ca5c",
+    "supplementary_status.json": "91f71e4fd03b7f22e59c87d24602112bbffe076d1c50c6d4d38d6e4e00157c20",
+    "within_group_auroc.csv": "f5b11f9c4dedefe392958a0be9720517fc8107913009292c09dd729fd12f4a86"
+  },
+  "note": "Offline analysis of saved scores; no generation or neural rescoring; same frozen dev/eval and analysis code."
+}

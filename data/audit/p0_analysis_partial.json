@@ -1,0 +1,649 @@
+{
+  "coverage": {
+    "A_assessor1": {
+      "expected": 200,
+      "valid_unique": 200,
+      "complete_batch_rows": 200,
+      "partial_only_rows": 0,
+      "missing": 0,
+      "duplicate_identical_rows": 0,
+      "planned_batches": 50,
+      "complete_batches": 50
+    },
+    "A_assessor2": {
+      "expected": 200,
+      "valid_unique": 200,
+      "complete_batch_rows": 200,
+      "partial_only_rows": 0,
+      "missing": 0,
+      "duplicate_identical_rows": 0,
+      "planned_batches": 50,
+      "complete_batches": 50
+    },
+    "B_decomposer": {
+      "expected": 157,
+      "valid_unique": 157,
+      "complete_batch_rows": 157,
+      "partial_only_rows": 0,
+      "missing": 0,
+      "duplicate_identical_rows": 0,
+      "planned_batches": 157,
+      "complete_batches": 157
+    },
+    "C_assessor1": {
+      "expected": 200,
+      "valid_unique": 200,
+      "complete_batch_rows": 200,
+      "partial_only_rows": 0,
+      "missing": 0,
+      "duplicate_identical_rows": 0,
+      "planned_batches": 50,
+      "complete_batches": 50
+    },
+    "C_assessor2": {
+      "expected": 200,
+      "valid_unique": 83,
+      "complete_batch_rows": 80,
+      "partial_only_rows": 3,
+      "missing": 117,
+      "duplicate_identical_rows": 36,
+      "planned_batches": 50,
+      "complete_batches": 20
+    }
+  },
+  "agreement": {
+    "verdict": {
+      "n": 200,
+      "agreement": 0.85,
+      "kappa": 0.7714111551356294
+    },
+    "sentences": {
+      "n": 243,
+      "agreement": 0.897119341563786,
+      "kappa": 0.7974662443740623
+    },
+    "propositions": {
+      "n": 180,
+      "agreement": 0.95,
+      "kappa": 0.8693548387096774
+    }
+  },
+  "common_coverage_briefs": 83,
+  "assessors": {
+    "1": {
+      "strata": {
+        "overlap_incomplete": {
+          "n": 20,
+          "verdicts": {
+            "support": 12,
+            "abstain": 3,
+            "refute": 5
+          },
+          "gold_justified": 16,
+          "r1_correct_without_justification": 2,
+          "r2_correct_without_justification": 1
+        },
+        "low_correct": {
+          "n": 30,
+          "verdicts": {
+            "refute": 11,
+            "abstain": 3,
+            "support": 16
+          },
+          "gold_justified": 27,
+          "r1_correct_without_justification": 3,
+          "r2_correct_without_justification": 3
+        },
+        "high_correct": {
+          "n": 30,
+          "verdicts": {
+            "refute": 19,
+            "support": 9,
+            "abstain": 2
+          },
+          "gold_justified": 28,
+          "r1_correct_without_justification": 2,
+          "r2_correct_without_justification": 0
+        },
+        "low_incorrect": {
+          "n": 30,
+          "verdicts": {
+            "abstain": 9,
+            "support": 11,
+            "refute": 10
+          },
+          "gold_justified": 15,
+          "r1_correct_without_justification": 0,
+          "r2_correct_without_justification": 3
+        },
+        "main_complete": {
+          "n": 20,
+          "verdicts": {
+            "refute": 9,
+            "abstain": 2,
+            "support": 9
+          },
+          "gold_justified": 18,
+          "r1_correct_without_justification": 0,
+          "r2_correct_without_justification": 0
+        },
+        "main_incomplete": {
+          "n": 20,
+          "verdicts": {
+            "support": 5,
+            "refute": 6,
+            "abstain": 9
+          },
+          "gold_justified": 11,
+          "r1_correct_without_justification": 3,
+          "r2_correct_without_justification": 4
+        },
+        "high_incorrect": {
+          "n": 30,
+          "verdicts": {
+            "abstain": 10,
+            "refute": 7,
+            "support": 13
+          },
+          "gold_justified": 18,
+          "r1_correct_without_justification": 0,
+          "r2_correct_without_justification": 2
+        },
+        "overlap_complete": {
+          "n": 20,
+          "verdicts": {
+            "support": 14,
+            "refute": 6
+          },
+          "gold_justified": 19,
+          "r1_correct_without_justification": 0,
+          "r2_correct_without_justification": 0
+        }
+      },
+      "natural_gold_justified": 88,
+      "extract_pair_justification": {
+        "main": {
+          "n": 20,
+          "complete": 18,
+          "incomplete": 11,
+          "complete_minus_incomplete_ci95": [
+            0.35,
+            0.1,
+            0.6
+          ]
+        },
+        "overlap": {
+          "n": 20,
+          "complete": 19,
+          "incomplete": 16,
+          "complete_minus_incomplete_ci95": [
+            0.15,
+            0.0,
+            0.3
+          ]
+        }
+      },
+      "natural_binary_comparison": {
+        "0": {
+          "n": 56,
+          "available_natural": 120,
+          "excluded_reference_adequacy": 64,
+          "auc_descriptive_only": {
+            "semantic_gold_justified": {
+              "positive": 48,
+              "negative": 8,
+              "binary_sentence_flat": 0.49869791666666663,
+              "binary_sentence_route": 0.5625,
+              "binary_proposition_flat": 0.6901041666666667,
+              "binary_proposition_route": 0.6145833333333333,
+              "old_soft_flat": 0.6223958333333334,
+              "old_soft_route": 0.5963541666666666
+            },
+            "r1_correct": {
+              "positive": 36,
+              "negative": 20,
+              "binary_sentence_flat": 0.5625,
+              "binary_sentence_route": 0.5833333333333333,
+              "binary_proposition_flat": 0.5493055555555555,
+              "binary_proposition_route": 0.5361111111111111,
+              "old_soft_flat": 0.5569444444444445,
+              "old_soft_route": 0.49166666666666664
+            },
+            "r2_correct": {
+              "positive": 34,
+              "negative": 22,
+              "binary_sentence_flat": 0.4572192513368984,
+              "binary_sentence_route": 0.4385026737967915,
+              "binary_proposition_flat": 0.5721925133689839,
+              "binary_proposition_route": 0.5307486631016043,
+              "old_soft_flat": 0.47058823529411764,
+              "old_soft_route": 0.43449197860962563
+            }
+          }
+        },
+        "1": {
+          "n": 56,
+          "available_natural": 120,
+          "excluded_reference_adequacy": 64,
+          "auc_descriptive_only": {
+            "semantic_gold_justified": {
+              "positive": 48,
+              "negative": 8,
+              "binary_sentence_flat": 0.5,
+              "binary_sentence_route": 0.5625,
+              "binary_proposition_flat": 0.6901041666666667,
+              "binary_proposition_route": 0.6145833333333333,
+              "old_soft_flat": 0.6223958333333334,
+              "old_soft_route": 0.5963541666666666
+            },
+            "r1_correct": {
+              "positive": 36,
+              "negative": 20,
+              "binary_sentence_flat": 0.5652777777777778,
+              "binary_sentence_route": 0.5833333333333333,
+              "binary_proposition_flat": 0.5493055555555555,
+              "binary_proposition_route": 0.5361111111111111,
+              "old_soft_flat": 0.5569444444444445,
+              "old_soft_route": 0.49166666666666664
+            },
+            "r2_correct": {
+              "positive": 34,
+              "negative": 22,
+              "binary_sentence_flat": 0.45320855614973266,
+              "binary_sentence_route": 0.4385026737967915,
+              "binary_proposition_flat": 0.5721925133689839,
+              "binary_proposition_route": 0.5307486631016043,
+              "old_soft_flat": 0.47058823529411764,
+              "old_soft_route": 0.43449197860962563
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "strata": {
+        "overlap_incomplete": {
+          "n": 20,
+          "verdicts": {
+            "support": 10,
+            "abstain": 7,
+            "refute": 3
+          },
+          "gold_justified": 12,
+          "r1_correct_without_justification": 4,
+          "r2_correct_without_justification": 2
+        },
+        "low_correct": {
+          "n": 30,
+          "verdicts": {
+            "refute": 11,
+            "support": 14,
+            "abstain": 5
+          },
+          "gold_justified": 25,
+          "r1_correct_without_justification": 5,
+          "r2_correct_without_justification": 3
+        },
+        "high_correct": {
+          "n": 30,
+          "verdicts": {
+            "refute": 12,
+            "support": 10,
+            "abstain": 7,
+            "ambiguous": 1
+          },
+          "gold_justified": 22,
+          "r1_correct_without_justification": 8,
+          "r2_correct_without_justification": 6
+        },
+        "low_incorrect": {
+          "n": 30,
+          "verdicts": {
+            "abstain": 11,
+            "support": 11,
+            "refute": 8
+          },
+          "gold_justified": 13,
+          "r1_correct_without_justification": 0,
+          "r2_correct_without_justification": 3
+        },
+        "main_complete": {
+          "n": 20,
+          "verdicts": {
+            "refute": 6,
+            "abstain": 5,
+            "support": 9
+          },
+          "gold_justified": 15,
+          "r1_correct_without_justification": 2,
+          "r2_correct_without_justification": 3
+        },
+        "main_incomplete": {
+          "n": 20,
+          "verdicts": {
+            "support": 4,
+            "abstain": 13,
+            "refute": 3
+          },
+          "gold_justified": 7,
+          "r1_correct_without_justification": 7,
+          "r2_correct_without_justification": 7
+        },
+        "high_incorrect": {
+          "n": 30,
+          "verdicts": {
+            "abstain": 13,
+            "refute": 4,
+            "support": 13
+          },
+          "gold_justified": 15,
+          "r1_correct_without_justification": 0,
+          "r2_correct_without_justification": 2
+        },
+        "overlap_complete": {
+          "n": 20,
+          "verdicts": {
+            "support": 14,
+            "refute": 6
+          },
+          "gold_justified": 19,
+          "r1_correct_without_justification": 0,
+          "r2_correct_without_justification": 0
+        }
+      },
+      "natural_gold_justified": 75,
+      "extract_pair_justification": {
+        "main": {
+          "n": 20,
+          "complete": 15,
+          "incomplete": 7,
+          "complete_minus_incomplete_ci95": [
+            0.4,
+            0.1,
+            0.65
+          ]
+        },
+        "overlap": {
+          "n": 20,
+          "complete": 19,
+          "incomplete": 12,
+          "complete_minus_incomplete_ci95": [
+            0.35,
+            0.15,
+            0.55
+          ]
+        }
+      },
+      "natural_binary_comparison": {
+        "0": {
+          "n": 27,
+          "available_natural": 54,
+          "excluded_reference_adequacy": 27,
+          "auc_descriptive_only": {
+            "semantic_gold_justified": {
+              "positive": 24,
+              "negative": 3,
+              "binary_sentence_flat": 0.5208333333333334,
+              "binary_sentence_route": 0.45833333333333337,
+              "binary_proposition_flat": 0.7777777777777779,
+              "binary_proposition_route": 0.6666666666666667,
+              "old_soft_flat": 0.6111111111111112,
+              "old_soft_route": 0.3055555555555556
+            },
+            "r1_correct": {
+              "positive": 21,
+              "negative": 6,
+              "binary_sentence_flat": 0.6150793650793651,
+              "binary_sentence_route": 0.5595238095238095,
+              "binary_proposition_flat": 0.7896825396825397,
+              "binary_proposition_route": 0.5833333333333333,
+              "old_soft_flat": 0.5476190476190477,
+              "old_soft_route": 0.4444444444444444
+            },
+            "r2_correct": {
+              "positive": 15,
+              "negative": 12,
+              "binary_sentence_flat": 0.49999999999999994,
+              "binary_sentence_route": 0.43333333333333335,
+              "binary_proposition_flat": 0.6833333333333333,
+              "binary_proposition_route": 0.5416666666666667,
+              "old_soft_flat": 0.4111111111111111,
+              "old_soft_route": 0.32222222222222224
+            }
+          }
+        },
+        "1": {
+          "n": 27,
+          "available_natural": 54,
+          "excluded_reference_adequacy": 27,
+          "auc_descriptive_only": {
+            "semantic_gold_justified": {
+              "positive": 24,
+              "negative": 3,
+              "binary_sentence_flat": 0.5208333333333334,
+              "binary_sentence_route": 0.45833333333333337,
+              "binary_proposition_flat": 0.7777777777777779,
+              "binary_proposition_route": 0.6666666666666667,
+              "old_soft_flat": 0.6111111111111112,
+              "old_soft_route": 0.3055555555555556
+            },
+            "r1_correct": {
+              "positive": 21,
+              "negative": 6,
+              "binary_sentence_flat": 0.6150793650793651,
+              "binary_sentence_route": 0.5595238095238095,
+              "binary_proposition_flat": 0.7896825396825397,
+              "binary_proposition_route": 0.5833333333333333,
+              "old_soft_flat": 0.5476190476190477,
+              "old_soft_route": 0.4444444444444444
+            },
+            "r2_correct": {
+              "positive": 15,
+              "negative": 12,
+              "binary_sentence_flat": 0.49999999999999994,
+              "binary_sentence_route": 0.43333333333333335,
+              "binary_proposition_flat": 0.6833333333333333,
+              "binary_proposition_route": 0.5416666666666667,
+              "old_soft_flat": 0.4111111111111111,
+              "old_soft_route": 0.32222222222222224
+            }
+          }
+        }
+      }
+    }
+  },
+  "matched_coverage": {
+    "1": {
+      "0": {
+        "n": 27,
+        "available_natural": 54,
+        "excluded_reference_adequacy": 27,
+        "auc_descriptive_only": {
+          "semantic_gold_justified": {
+            "positive": 26,
+            "negative": 1,
+            "binary_sentence_flat": 0.7307692307692308,
+            "binary_sentence_route": 0.3269230769230769,
+            "binary_proposition_flat": 0.9230769230769231,
+            "binary_proposition_route": 0.4807692307692308,
+            "old_soft_flat": 0.8846153846153846,
+            "old_soft_route": 0.4230769230769231
+          },
+          "r1_correct": {
+            "positive": 21,
+            "negative": 6,
+            "binary_sentence_flat": 0.6071428571428572,
+            "binary_sentence_route": 0.6071428571428572,
+            "binary_proposition_flat": 0.7063492063492064,
+            "binary_proposition_route": 0.5833333333333333,
+            "old_soft_flat": 0.5476190476190477,
+            "old_soft_route": 0.4444444444444444
+          },
+          "r2_correct": {
+            "positive": 15,
+            "negative": 12,
+            "binary_sentence_flat": 0.43333333333333335,
+            "binary_sentence_route": 0.35,
+            "binary_proposition_flat": 0.638888888888889,
+            "binary_proposition_route": 0.5416666666666667,
+            "old_soft_flat": 0.4111111111111111,
+            "old_soft_route": 0.32222222222222224
+          }
+        }
+      },
+      "1": {
+        "n": 27,
+        "available_natural": 54,
+        "excluded_reference_adequacy": 27,
+        "auc_descriptive_only": {
+          "semantic_gold_justified": {
+            "positive": 26,
+            "negative": 1,
+            "binary_sentence_flat": 0.7307692307692308,
+            "binary_sentence_route": 0.3269230769230769,
+            "binary_proposition_flat": 0.9230769230769231,
+            "binary_proposition_route": 0.4807692307692308,
+            "old_soft_flat": 0.8846153846153846,
+            "old_soft_route": 0.4230769230769231
+          },
+          "r1_correct": {
+            "positive": 21,
+            "negative": 6,
+            "binary_sentence_flat": 0.6111111111111112,
+            "binary_sentence_route": 0.6071428571428572,
+            "binary_proposition_flat": 0.7063492063492064,
+            "binary_proposition_route": 0.5833333333333333,
+            "old_soft_flat": 0.5476190476190477,
+            "old_soft_route": 0.4444444444444444
+          },
+          "r2_correct": {
+            "positive": 15,
+            "negative": 12,
+            "binary_sentence_flat": 0.4277777777777778,
+            "binary_sentence_route": 0.35,
+            "binary_proposition_flat": 0.638888888888889,
+            "binary_proposition_route": 0.5416666666666667,
+            "old_soft_flat": 0.4111111111111111,
+            "old_soft_route": 0.32222222222222224
+          }
+        }
+      }
+    },
+    "2": {
+      "0": {
+        "n": 27,
+        "available_natural": 54,
+        "excluded_reference_adequacy": 27,
+        "auc_descriptive_only": {
+          "semantic_gold_justified": {
+            "positive": 24,
+            "negative": 3,
+            "binary_sentence_flat": 0.5208333333333334,
+            "binary_sentence_route": 0.45833333333333337,
+            "binary_proposition_flat": 0.7777777777777779,
+            "binary_proposition_route": 0.6666666666666667,
+            "old_soft_flat": 0.6111111111111112,
+            "old_soft_route": 0.3055555555555556
+          },
+          "r1_correct": {
+            "positive": 21,
+            "negative": 6,
+            "binary_sentence_flat": 0.6150793650793651,
+            "binary_sentence_route": 0.5595238095238095,
+            "binary_proposition_flat": 0.7896825396825397,
+            "binary_proposition_route": 0.5833333333333333,
+            "old_soft_flat": 0.5476190476190477,
+            "old_soft_route": 0.4444444444444444
+          },
+          "r2_correct": {
+            "positive": 15,
+            "negative": 12,
+            "binary_sentence_flat": 0.49999999999999994,
+            "binary_sentence_route": 0.43333333333333335,
+            "binary_proposition_flat": 0.6833333333333333,
+            "binary_proposition_route": 0.5416666666666667,
+            "old_soft_flat": 0.4111111111111111,
+            "old_soft_route": 0.32222222222222224
+          }
+        }
+      },
+      "1": {
+        "n": 27,
+        "available_natural": 54,
+        "excluded_reference_adequacy": 27,
+        "auc_descriptive_only": {
+          "semantic_gold_justified": {
+            "positive": 24,
+            "negative": 3,
+            "binary_sentence_flat": 0.5208333333333334,
+            "binary_sentence_route": 0.45833333333333337,
+            "binary_proposition_flat": 0.7777777777777779,
+            "binary_proposition_route": 0.6666666666666667,
+            "old_soft_flat": 0.6111111111111112,
+            "old_soft_route": 0.3055555555555556
+          },
+          "r1_correct": {
+            "positive": 21,
+            "negative": 6,
+            "binary_sentence_flat": 0.6150793650793651,
+            "binary_sentence_route": 0.5595238095238095,
+            "binary_proposition_flat": 0.7896825396825397,
+            "binary_proposition_route": 0.5833333333333333,
+            "old_soft_flat": 0.5476190476190477,
+            "old_soft_route": 0.4444444444444444
+          },
+          "r2_correct": {
+            "positive": 15,
+            "negative": 12,
+            "binary_sentence_flat": 0.49999999999999994,
+            "binary_sentence_route": 0.43333333333333335,
+            "binary_proposition_flat": 0.6833333333333333,
+            "binary_proposition_route": 0.5416666666666667,
+            "old_soft_flat": 0.4111111111111111,
+            "old_soft_route": 0.32222222222222224
+          }
+        }
+      }
+    }
+  },
+  "missing_c2": {
+    "overlap_incomplete": {
+      "n": 20,
+      "available": 7
+    },
+    "low_correct": {
+      "n": 30,
+      "available": 16
+    },
+    "high_correct": {
+      "n": 30,
+      "available": 16
+    },
+    "low_incorrect": {
+      "n": 30,
+      "available": 13
+    },
+    "main_complete": {
+      "n": 20,
+      "available": 3
+    },
+    "main_incomplete": {
+      "n": 20,
+      "available": 8
+    },
+    "high_incorrect": {
+      "n": 30,
+      "available": 9
+    },
+    "overlap_complete": {
+      "n": 20,
+      "available": 11
+    }
+  },
+  "reference_adequacy": {
+    "inadequate": 101,
+    "adequate": 213,
+    "uncertain": 4
+  },
+  "status": "PARTIAL_C2_COMPLETE_CASE_DIAGNOSTIC"
+}

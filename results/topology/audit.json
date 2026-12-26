@@ -1,0 +1,15 @@
+{
+  "raw_sha256": "baf5749e4a27abe89ab923e37864e81f622aee0cd22d04b0e05e8a0fbc1ec370",
+  "canonical_sha256": "8a5574fec3e5b823616936eea10b903880867950cbdabe90ac6850f035458c56",
+  "source_files_verified": 19,
+  "result_files_verified": 18,
+  "rows_total": 8214,
+  "nli_rows_arithmetic_verified": 8003,
+  "max_absolute_arithmetic_error": 1.1102230246251565e-15,
+  "common_heldout": 3887,
+  "bootstrap_draws": 2000,
+  "seed": 20261218,
+  "script_sha256": "b9102eb6e5e82d2be529287273fd04e36dd302f624001b372f10b3dc7db2396e",
+  "route_math_sha256": "2358cbf44ce46d94a6e752c538e130650e24cf436326c1becadb0009da176fc0",
+  "notes": "Post-hoc descriptive nominal 95% confidence intervals; no feature selection, no refit, no neural scoring. Raw and calibrated AUROC distinguished. Main co-primary tests unchanged."
+}

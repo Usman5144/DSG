@@ -1,0 +1,9 @@
+{
+  "input_sha": "09d87113476b271917bd764ee58210711f3b0b0824a1d32a77c790410036896b",
+  "model": "cross-encoder/nli-distilroberta-base",
+  "revision": "b14d131f9d32668a5e6a982729b57ff6ed5dfcbd",
+  "device": "cpu",
+  "torch": "2.15.0",
+  "transformers": "4.57.6",
+  "max_length": 512
+}

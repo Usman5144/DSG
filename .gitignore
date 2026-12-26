@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+.DS_Store
+.ipynb_checkpoints/
+raw/
+private/
+models/
+checkpoints/
+*.pem
+*.key

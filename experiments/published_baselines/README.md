@@ -1,0 +1,41 @@
+# DSG published-baseline supplement V1
+18 December 2026 — independent of the completed ten-generator primary study.
+
+## Run once on the Mac
+Requires your original read-only archive and exported ZIP (already created), git, internet access for public model/dependency downloads, and sufficient free disk (allow approximately 35–45 GB for weights, Python runtimes, caches and environments). No account, API key or hosted inference is required. This uses CPU deliberately for version/device compatibility; inference can take many hours and possibly more than a day. The launcher reports throughput. Do not open multiple copies. Do not use the original .venv for dependency installation. The official AlignScore package has a legacy Torch requirement; its isolated Python 3.10 environment is created automatically; MiniCheck and BARTScore use isolated Python 3.11.
+
+Unzip into Downloads, then:
+```bash
+cd ~/ACL2027/DSG/DSG_FULL_STUDY
+caffeinate -i bash ~/Downloads/DSG_PUBLISHED_BASELINES_V1/run_mac.sh
+```
+If your canonical archive is at a different location, set `DSG_CANONICAL=/path/to/DSG_CONSOLIDATED_10_GENERATORS.zip`; if raw is elsewhere, use `DSG_RAW`. Exact expected SHA-256 values appear in prepare.py. Work is written only beneath `results_published_baselines_v1` and the final new ZIP to Downloads. Do not delete this directory during a restart. Completed score rows are skipped on rerun, and configuration/asset hashes must match. Interrupted uncommitted batches (at most four rows) can be recomputed locally; no paid request or original generation is repeated. Do not rerun a completed job. If a process was killed without cleanup, check the PID in `.runlock/pid` before removing a stale lock. No experiment changes are automatic.
+
+The official code commits and model revisions are resolved and recorded before inference; the associated weight/tokenizer SHA-256 hashes are calculated. Downloads use only official repositories and no hosted inference. No dynamic or third-party model code is downloaded from arbitrary sources. The legacy official .ckpt uses PyTorch serialization: only the named official checkpoint is accepted. Requirements are pinned where possible and complete pip-freeze lists recorded. The package uses the official model implementation, not a local re-creation. CPU hardware, Python environment, batch size, input manifest, script and code/weight hashes are recorded; do not change a partially scored method's config. If the official device/model API or dependency resolution fails, do not invent scores or modify the historical pipeline; upload the partial results ZIP and the launcher log. If no ZIP is produced, upload `results_published_baselines_v1/logs/launcher.log` (inspect for personal paths first). The source code and checkpoints are not distributed.
+
+## Fixed plan before scores
+- **AlignScore (ACL 2023):** official large checkpoint, RoBERTa-large, nli_sp mode. Full-source→brief and brief→gold evidence union. The reverse direction is an application for coverage, not an additional published method. Built-in semantic chunk/segment handling remains unchanged.
+- **MiniCheck (EMNLP 2024):** official Flan-T5-Large. The brief is split with spaCy English blank sentencizer (pinned spaCy); source→individual brief sentence mean and minimum probabilities; brief→each annotated evidence unit mean probability. Unit strings include original titles. Official internal document chunking is retained. These aggregations are the study's explicit adaptations.
+- **BARTScore (NeurIPS 2021):** official BARTScorer and facebook/bart-large-cnn checkpoint; full-source→brief and brief→reference union. Average target-token log-likelihood; higher is better. Inputs over the official 1024-token cap are rejected rather than silently truncated. QAEval is deferred because the official dependency stack (PyTorch 1.6, AllenNLP 1.1, transformers 3.0.2, spaCy 2.2.4) predates native Apple Silicon compatibility. This reserve selection was made without any access to new held-out scores; not a claim about QAEval quality.
+
+Original source is read from the saved full-source control and verified against all its original selected units. Reference is the newline-delimited annotated union in sorted ID order. All 6,093 common natural rows (2,206 dev; 3,887 held-out) and 420 held-out controls are targeted. A fixed 30-task hashed dev-only pilot (20 FEVER, 10 SciFact; one response per task) checks finite scores, coverage, an independent support-vs-contradiction fixture, runtime and the API. No selection based on accuracy or AUROC. The full run starts automatically once the pilot passes. Seven scalar scores, three method ledgers. There are no new reader predictions, generator outputs or old NLI calculations.
+
+The official inference APIs cannot be exercised in the authoring workspace without the models; the Mac setup and actual forward pass are therefore **not yet verified**. The fixture and input/scoring schema gates are intentionally fail-closed. If a method stops, its partial scores remain, and other methods are attempted. Never present an incomplete panel as completed. Model libraries implement their own splitting and input processing; do not misrepresent this as a universal no-truncation guarantee.
+
+## Analysis
+All reader outcomes are kept outside metric inference. Original held-out reader correctness, all 23 baseline probabilities and response/task IDs are joined and verified. Scalar calibration fits StandardScaler + logistic regression C=1 on development only. Report raw AUROC, calibrated AUROC, AUPRC, Brier, balanced accuracy; include every original frozen baseline on each exact matching intersection. Also report a common all-method intersection (if all three methods are complete, all 3,887 evaluation rows) and class/task counts. Paired task bootstrap (2,000 clusters resampled with replacement, fixed seed 20261218, fixed predictions) supplies nominal 95% intervals versus the frozen learned flat comparator. A separate exploratory published-only versus published-plus-exact-DSG fit uses the same development-only split and assesses incremental information, not a replacement for H2 or the original matched learned-flat feature set. Controlled-pair preference reports complete vs incomplete mean score and ties-half-credit preference; duplicated reader rows are identical for this reader-independent structural comparison. No score or primary decision is overwritten. Do not treat the new comparisons as new confirmatory tests.
+
+## Output
+Upload `~/Downloads/DSG_PUBLISHED_BASELINES_RESULTS.zip` after execution. It includes raw **new numeric scores** keyed by IDs, fitted coefficients, matched predictive metrics, task-bootstrap intervals, controlled-pair scores, coverage, environment snapshots, model/code provenance and manifest checksums. Score ledgers are saved independently in the work folder. On partial results, the ZIP is marked PARTIAL: upload it rather than restart the completed stages.
+
+## Verification already conducted in authoring environment
+- Both exact archive SHA-256, all cross-manifest file hashes, source controls, reader outcome joins and counts passed on the real archive.
+- Analysis executed on synthetic deterministic mock scores with the real row schema and paired bootstrap. Mock scores are not included, exported, or reported as results.
+- Python compilation and Bash syntax checks. Actual public downloads, model installs and neural inference must be verified on Mac.
+- Revised manuscript in this ZIP incorporates real, completed topology findings; the new baseline result table remains explicitly pending. No new empirical score is implied.
+
+## Sources
+- Zha et al. (ACL 2023): https://aclanthology.org/2023.acl-long.634/ ; https://github.com/yuh-zha/AlignScore ; https://huggingface.co/yzha/AlignScore
+- Tang et al. (EMNLP 2024): https://aclanthology.org/2024.emnlp-main.499/ ; https://github.com/Liyan06/MiniCheck ; https://huggingface.co/lytang/MiniCheck-Flan-T5-Large
+- Yuan et al. (NeurIPS 2021): https://proceedings.neurips.cc/paper/2021/hash/e4d2b6e6fdeca3e60e0f1a62fee3d9dd-Abstract.html ; https://github.com/neulab/BARTScore
+- Deutsch et al. (TACL 2021): https://aclanthology.org/2021.tacl-1.47/ ; https://github.com/danieldeutsch/qaeval ; https://github.com/danieldeutsch/sacrerouge/blob/master/doc/metrics/qaeval.md

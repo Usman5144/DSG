@@ -1,0 +1,66 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.72in,a4paper]{geometry}
+\usepackage{times,booktabs,amsmath}
+\pagestyle{empty}
+\begin{document}
+\noindent{\Large\bfseries Supplementary comparison of route scores}\par
+\medskip
+\noindent Decision Sufficiency Graphs $\cdot$ Anonymous ACL submission
+\bigskip
+
+\noindent For each annotated route $R$, we compute the product, minimum or arithmetic mean of the same unit retention estimates $p_u$. Each rule takes the largest value across routes. Independent union combines route probabilities as independent events. Exact DSG accounts for shared units. The first three rules rank individual routes, whereas both union rules estimate the probability of preserving at least one route.
+
+\subsection*{Complete-extract preference}
+Both members of a pair contain the same number of sentences. All rules use the annotated routes that define completeness. Ties receive half credit. The primary judge gives higher preference to the three single-route rules than to exact DSG. The overlap correction compares only the two union rules.
+\begin{center}
+\begin{tabular}{lrr}\toprule
+Rule & Main (210 pairs) & Overlap (150 pairs)\\\midrule
+Maximum product &92.86\%&93.33\%\\
+Maximum minimum&91.43\%&91.33\%\\
+Maximum mean&90.48\%&92.67\%\\
+Threshold .5&65.00\%&63.00\%\\
+Threshold .9&83.33\%&81.67\%\\
+Independent union&80.95\%&78.00\%\\
+Exact DSG&82.86\%&89.33\%\\\bottomrule
+\end{tabular}
+\end{center}
+\noindent With the alternative judge, maximum product reaches 90.00\% and 65.33\%, compared with 90.00\% and 66.00\% for exact DSG.
+
+\subsection*{Reader accuracy after extract selection (\%)}
+\begin{center}
+\begin{tabular}{lrrrr}\toprule
+ &\multicolumn{2}{c}{Main}&\multicolumn{2}{c}{Overlap}\\
+Rule & R1 & R2 & R1 & R2\\\midrule
+Uniform & 78.10 & 80.24 & 75.67 & 72.00\\
+\midrule
+Mean coverage & 76.67 & 80.48 & 75.33 & 71.33\\
+Sentence NLI & 80.48 & 80.00 & 76.67 & 74.67\\
+Independent union & 84.76 & 87.62 & 84.00 & 79.33\\
+Exact DSG & 85.24 & 87.62 & 89.33 & 85.33\\
+Maximum product & 88.10 & 89.52 & 90.00 & 86.00\\
+\midrule
+Complete extract & 89.05 & 90.95 & 90.67 & 87.33\\
+\bottomrule\end{tabular}
+\end{center}
+\noindent For generated candidates across 400 claims, maximum product and maximum minimum each yield 84.00\% R1 and 71.50\% R2 accuracy. Exact DSG yields 83.00\% and 70.46\%.
+
+\subsection*{Generated-brief prediction and comparator selection}
+\begin{center}
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{R1 AUROC}&\multicolumn{2}{c}{R2 AUROC}\\
+Model & Dev.&Test&Dev.&Test\\\midrule
+\multicolumn{5}{l}{\emph{Main cohort}}\\
+Flat & \textbf{0.7165} & 0.7022 & \textbf{0.7128} & 0.7254\\
++ Maximum & 0.7160 & 0.7017 & 0.7125 & 0.7234\\
++ Independent & 0.7153 & 0.7021 & 0.7119 & 0.7240\\
++ Exact DSG & 0.7153 & 0.7020 & 0.7119 & 0.7239\\
+\midrule
+\multicolumn{5}{l}{\emph{Overlap cohort}}\\
+Flat & 0.6953 & 0.6877 & \textbf{0.7665} & 0.6537\\
++ Maximum & \textbf{0.7297} & 0.6652 & 0.7581 & 0.6510\\
++ Independent & 0.7227 & 0.6679 & 0.7405 & 0.6522\\
++ Exact DSG & 0.7250 & 0.6615 & 0.7553 & 0.6518\\
+\bottomrule\end{tabular}
+\end{center}
+\noindent Maximum denotes the maximum-product feature. Bold entries identify the original development-selected comparators. On 281 overlap briefs the paired R1 difference for exact DSG versus the selected maximum-product model is $-0.003735$ (95\% CI $[-0.010072,0.002475]$). This comparison uses the original selection and unrounded estimates.
+\end{document}

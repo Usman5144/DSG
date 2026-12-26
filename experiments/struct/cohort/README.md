@@ -1,0 +1,9 @@
+# DSG-STRUCT cohort preparation — phase 1
+Preflight verified 605 structurally eligible overlapping train cases and 31 overlapping public-dev cases. A 150-case public-dev test split is impossible. Before any new reader outcomes, revise to unused FEVER train claims with separate page-disjoint 50 project-development and 150 project-held-out targets. Reserve up to 31 public-dev overlap cases as separate external sensitivity, after enforcing page disjointness, plus a 50-case unused-train disjoint negative-control subset. Select eval first, then dev, then disjoint, then public-dev cases; fixed hash; target balanced labels then fill without outcomes. Original 630 tasks and 861 FEVER pages are excluded. The existing independent-of-main-study claim does not imply pretraining independence. This is an extension using previously unused public data, not a blind test.
+
+Run from project:
+```bash
+cd ~/ACL2027/DSG/DSG_FULL_STUDY
+caffeinate -i .venv/bin/python -u ~/Downloads/DSG_STRUCT_COHORT_V1/prepare_cohort.py
+```
+Keep the verified preflight ZIP in Downloads. Upload DSG_STRUCT_COHORT.zip. The script verifies the previously frozen claims, annotation releases, wiki archive and uploaded preflight SHA-256, scans the original wiki ZIP without extracting or downloading it, resolves evidence coordinates, checks source word caps and equal cardinality / length ratio, uses deterministic title-prefix/bracket normalization and distractors, and records all text attrition. A different normalization from the original study is a documented extension choice. Output is a proposed cohort, not a completed experiment. The source split change is prospective, before reader outcomes. Test on the local wiki archive has not yet run; the embedded fixture is synthetic. No API, inference, original writes, or DB operations. Retain failures; do not select on outcomes. No new model inference until cohort review and protocol freeze.

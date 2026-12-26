@@ -1,0 +1,25 @@
+{
+  "sha256": "09d87113476b271917bd764ee58210711f3b0b0824a1d32a77c790410036896b",
+  "rows": 7751,
+  "unit_pairs": 24423,
+  "counts": {
+    "main|dev|complete": 117,
+    "main|dev|incomplete": 117,
+    "main|dev|natural": 2206,
+    "main|eval|complete": 210,
+    "main|eval|incomplete": 210,
+    "main|eval|natural": 3887,
+    "struct|dev_overlap|complete": 50,
+    "struct|dev_overlap|incomplete": 50,
+    "struct|dev_overlap|natural": 96,
+    "struct|eval_disjoint|complete": 50,
+    "struct|eval_disjoint|incomplete": 50,
+    "struct|eval_disjoint|natural": 95,
+    "struct|eval_overlap|complete": 150,
+    "struct|eval_overlap|incomplete": 150,
+    "struct|eval_overlap|natural": 281,
+    "struct|external_overlap|complete": 8,
+    "struct|external_overlap|incomplete": 8,
+    "struct|external_overlap|natural": 16
+  }
+}
