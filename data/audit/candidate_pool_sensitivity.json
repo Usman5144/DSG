@@ -1,0 +1,90 @@
+{
+  "reader1": {
+    "original": {
+      "development_responses": 2206,
+      "heldout_responses": 3887,
+      "heldout_claims": 400,
+      "flat_auroc": 0.7021965520660792,
+      "exact_dsg_auroc": 0.7019803216553608,
+      "paired_comparison": {
+        "delta_auroc": -0.00021623041071838767,
+        "ci95": [
+          -0.0006973953101974739,
+          0.00024346900560359277
+        ],
+        "ci97_5": [
+          -0.0007524440542991645,
+          0.0003363941700913522
+        ],
+        "valid_resamples": 2000,
+        "task_clusters": 400,
+        "bootstrap_seed": 20261214
+      }
+    },
+    "excluding_affected_claims": {
+      "development_responses": 2187,
+      "heldout_responses": 3790,
+      "heldout_claims": 390,
+      "flat_auroc": 0.7010565174633094,
+      "exact_dsg_auroc": 0.7008029113222272,
+      "paired_comparison": {
+        "delta_auroc": -0.0002536061410822743,
+        "ci95": [
+          -0.0007154538211121969,
+          0.00020157776391969387
+        ],
+        "ci97_5": [
+          -0.0007591966648631529,
+          0.00025935930521840125
+        ],
+        "valid_resamples": 2000,
+        "task_clusters": 390,
+        "bootstrap_seed": 20261214
+      }
+    }
+  },
+  "reader2": {
+    "original": {
+      "development_responses": 2206,
+      "heldout_responses": 3887,
+      "heldout_claims": 400,
+      "flat_auroc": 0.725370565699069,
+      "exact_dsg_auroc": 0.7238654901820692,
+      "paired_comparison": {
+        "delta_auroc": -0.0015050755169997432,
+        "ci95": [
+          -0.003650182070425806,
+          0.0005168108676109034
+        ],
+        "ci97_5": [
+          -0.0039735628629359865,
+          0.0007727500177961933
+        ],
+        "valid_resamples": 2000,
+        "task_clusters": 400,
+        "bootstrap_seed": 20261214
+      }
+    },
+    "excluding_affected_claims": {
+      "development_responses": 2187,
+      "heldout_responses": 3790,
+      "heldout_claims": 390,
+      "flat_auroc": 0.7267443751694226,
+      "exact_dsg_auroc": 0.7248520991974503,
+      "paired_comparison": {
+        "delta_auroc": -0.0018922759719722793,
+        "ci95": [
+          -0.003942549405580709,
+          0.000171013904358512
+        ],
+        "ci97_5": [
+          -0.004226347246035896,
+          0.0005754470472171594
+        ],
+        "valid_resamples": 2000,
+        "task_clusters": 390,
+        "bootstrap_seed": 20261214
+      }
+    }
+  }
+}
