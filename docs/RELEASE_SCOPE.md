@@ -1,6 +1,6 @@
 # Release scope and provenance
 
-This repository combines the author's collected Mac source and numerical results with earlier archived experiment source and the offline numerical verification artifact. The original Python/shell experiment files are preserved without algorithmic changes. The quick-start reference scorer and verification wrapper are separate from the historical experiment launchers.
+This repository combines the Our collected Mac source and numerical results with earlier archived experiment source and the offline numerical verification artifact. The original Python/shell experiment files are preserved without algorithmic changes. The quick-start reference scorer and verification wrapper are separate from the historical experiment launchers.
 
 The main results and published baseline outputs are from the collected Mac release inspection; STRUCT, topology, strengthening, P0/P1 and published baseline implementation files come from saved experiment archives. Some original protocols describe earlier study stages. Do not interpret them as new or re-run results.
 
