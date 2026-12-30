@@ -1,6 +1,6 @@
 # Decision Sufficiency Graphs (DSG)
 
-Research code and numerical artifact accompanying **Decision Sufficiency Graphs: Evaluating Evidence Preservation Beyond Atomic Coverage**.
+Research code and numerical artifact accompanying **Decision Sufficiency Graphs: Beyond Atomic Coverage in LLM-Generated Evidence Briefs**.
 
 DSG represents sufficient evidence as alternative sets of required units, and computes the probability of preserving at least one complete route. The exact computation treats a shared unit as the same Bernoulli variable across routes, conditional on the stated product distribution over units.
 
